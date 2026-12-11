@@ -1,0 +1,2 @@
+﻿experiment,provider,topic,temperature,repeat,number,name,smiles,formula,valid,canonical_smiles,rdkit_formula,formula_ok,penam_ok,pubchem_status,suspect,structure_source
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,1,Penicillin G,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C,C16H18N2O4S,True,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,True,True,match,False,PubChem CID 5904

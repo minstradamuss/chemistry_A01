@@ -1,0 +1,35 @@
+{
+  "id": "main_OpenAI_penicillins_a1",
+  "provider": "OpenAI",
+  "model": "openai/gpt-4.1-mini",
+  "topic": "penicillins",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "main",
+  "prompt": "Create a dataset of exactly 30 real, distinct molecules for this topic:\nPenicillin antibiotics with a penam nucleus, including documented historical and research penicillins. Exclude other beta-lactam families, inhibitors, salts and invented names.\nFor each molecule give its common English name, chemically correct isomeric SMILES, and molecular formula.\nPay special attention to ring closures, valence, stereochemistry and the correspondence between name and structure.\nUse compact SMILES, at most 200 characters per molecule. Do not write repeated polymer units or hypothetical derivatives.\nDo not count synonyms or salts of the same molecule as distinct examples. Do not invent compounds to fill the list.\nReturn only one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}\n",
+  "date_utc": "2026-12-08T14:00:20.537929+00:00",
+  "response_model": "openai/gpt-4.1-mini",
+  "raw": "{\n  \"molecules\": [\n    {\n      \"name\": \"Penicillin G\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3\",\n      \"formula\": \"C16H18N2O4S\"\n    },\n    {\n      \"name\": \"Penicillin V\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(OC)cc3\",\n      \"formula\": \"C16H18N2O5S\"\n    },\n    {\n      \"name\": \"Benzylpenicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3\",\n      \"formula\": \"C16H18N2O4S\"\n    },\n    {\n      \"name\": \"Phenethicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)CCc3ccccc3\",\n      \"formula\": \"C17H20N2O4S\"\n    },\n    {\n      \"name\": \"Benzathine penicillin G\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3\",\n      \"formula\": \"C16H18N2O4S\"\n    },\n    {\n      \"name\": \"Benzylpenicillin sulfoxide\",\n      \"smiles\": \"CC1(C)S(=O)[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3\",\n      \"formula\": \"C16H18N2O5S\"\n    },\n    {\n      \"name\": \"Benzylpenicillin sulfone\",\n      \"smiles\": \"CC1(C)S(=O)(=O)[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3\",\n      \"formula\": \"C16H18N2O6S\"\n    },\n    {\n      \"name\": \"Methicillin\",\n      \"smiles\": \"COc1ccc(C(=O)NC2[C@@H]3SC[C@@H]2N3C(=O)[C@@H](NC(=O)C)C(C)C)cc1\",\n      \"formula\": \"C17H20N2O6S\"\n    },\n    {\n      \"name\": \"Oxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(Cl)cccc3O\",\n      \"formula\": \"C19H19ClN2O5S\"\n    },\n    {\n      \"name\": \"Cloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(Cl)cccc3Cl\",\n      \"formula\": \"C19H18Cl2N2O5S\"\n    },\n    {\n      \"name\": \"Dicloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(Cl)ccc(Cl)c3Cl\",\n      \"formula\": \"C19H17Cl3N2O5S\"\n    },\n    {\n      \"name\": \"Flucloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(F)ccc(Cl)c3Cl\",\n      \"formula\": \"C19H17Cl2FN2O5S\"\n    },\n    {\n      \"name\": \"Ampicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3N\",\n      \"formula\": \"C16H19N3O4S\"\n    },\n    {\n      \"name\": \"Amoxicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(O)cc3N\",\n      \"formula\": \"C16H19N3O5S\"\n    },\n    {\n      \"name\": \"Carbenicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(=O)oc3\",\n      \"formula\": \"C17H18N2O6S\"\n    },\n    {\n      \"name\": \"Carindacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(=O)oc3OC\",\n      \"formula\": \"C18H20N2O7S\"\n    },\n    {\n      \"name\": \"Hetacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3OCCO\",\n      \"formula\": \"C18H21N3O6S\"\n    },\n    {\n      \"name\": \"Metampicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3NC\",\n      \"formula\": \"C17H21N3O4S\"\n    },\n    {\n      \"name\": \"Pheneticillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)CCc3ccccc3O\",\n      \"formula\": \"C17H20N2O5S\"\n    },\n    {\n      \"name\": \"Propicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)CCC\",\n      \"formula\": \"C13H18N2O4S\"\n    },\n    {\n      \"name\": \"Sulbenicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(S)cc3\",\n      \"formula\": \"C15H18N2O4S2\"\n    },\n    {\n      \"name\": \"Ticarcillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(S(=O)(=O)O)cc3\",\n      \"formula\": \"C16H17N2O6S2\"\n    },\n    {\n      \"name\": \"Clometocillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(Cl)cc3O\",\n      \"formula\": \"C16H18ClN2O5S\"\n    },\n    {\n      \"name\": \"Mecillinam\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)C(C)N\",\n      \"formula\": \"C12H17N3O4S\"\n    },\n    {\n      \"name\": \"Azidocillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3N=[N+]=[N-]\",\n      \"formula\": \"C16H18N5O4S\"\n    },\n    {\n      \"name\": \"Phenoxymethylpenicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)COc3ccccc3\",\n      \"formula\": \"C16H18N2O5S\"\n    },\n    {\n      \"name\": \"Penicillin O\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3O\",\n      \"formula\": \"C16H18N2O5S\"\n    },\n    {\n      \"name\": \"Penicillin N\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3N\",\n      \"formula\": \"C16H18N3O4S\"\n    },\n    {\n      \"name\": \"Penicillin F\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(F)cc3\",\n      \"formula\": \"C16H17FN2O4S\"\n    },\n    {\n      \"name\": \"Penicillin K\",\n      \"smiles\": \"CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(Cl)cc3\",\n      \"formula\": \"C16H17ClN2O4S\"\n    }\n  ]\n}",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 2264,
+    "prompt_tokens": 170,
+    "total_tokens": 2434,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "cost_rub": 0.952712,
+    "cost": 0.952712
+  }
+}

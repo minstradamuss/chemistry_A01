@@ -1,0 +1,3 @@
+﻿provider,model,main_records,requests,first_response_utc,last_response_utc,cost_rub
+OpenAI,openai/gpt-4.1-mini,90,10,2026-12-08T14:00:20.537929+00:00,2026-12-08T14:17:54.621662+00:00,10.348615
+DeepSeek,deepseek/deepseek-v3.2,90,4,2026-12-08T14:00:47.000418+00:00,2026-12-08T14:17:59.042398+00:00,0.3136873685

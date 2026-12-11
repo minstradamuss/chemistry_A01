@@ -1,0 +1,37 @@
+{
+  "id": "main_DeepSeek_spices_a1",
+  "provider": "DeepSeek",
+  "model": "deepseek/deepseek-v3.2",
+  "topic": "spices",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "main",
+  "prompt": "Create a dataset of exactly 30 real, distinct molecules for this topic:\nIndividual compounds responsible for the taste, pungency or aroma of culinary spices, from different plants and chemical classes.\nFor each molecule give its common English name, chemically correct isomeric SMILES, and molecular formula.\nPay special attention to ring closures, valence, stereochemistry and the correspondence between name and structure.\nUse compact SMILES, at most 200 characters per molecule. Do not write repeated polymer units or hypothetical derivatives.\nDo not count synonyms or salts of the same molecule as distinct examples. Do not invent compounds to fill the list.\nReturn only one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}\n",
+  "date_utc": "2026-12-08T14:01:28.647896+00:00",
+  "response_model": "deepseek/deepseek-v3.2",
+  "raw": "```json\n{\n    \"molecules\": [\n        {\n            \"name\": \"Capsaicin\",\n            \"smiles\": \"CC(C)C1=CC=C(C=C1)OC(=O)CCCCCCCC/C=C/C(NC)C\",\n            \"formula\": \"C18H27NO3\"\n        },\n        {\n            \"name\": \"Piperine\",\n            \"smiles\": \"O=C(N1CCCCC1)C=CC=CC=CC2=CC3=C(C=C2)OCO3\",\n            \"formula\": \"C17H19NO3\"\n        },\n        {\n            \"name\": \"Cinnamaldehyde\",\n            \"smiles\": \"C1=CC=C(C=C1)C=CC=O\",\n            \"formula\": \"C9H8O\"\n        },\n        {\n            \"name\": \"Eugenol\",\n            \"smiles\": \"COC1=C(C=CC(=C1)CC=C)O\",\n            \"formula\": \"C10H12O2\"\n        },\n        {\n            \"name\": \"Anethole\",\n            \"smiles\": \"CC=1C=CC(=CC1OC)C=C\",\n            \"formula\": \"C10H12O\"\n        },\n        {\n            \"name\": \"Carvone\",\n            \"smiles\": \"CC1=CCC(CC1=O)C(=C)C\",\n            \"formula\": \"C10H14O\"\n        },\n        {\n            \"name\": \"Limonene\",\n            \"smiles\": \"CC1=CCC(CC1)C(=C)C\",\n            \"formula\": \"C10H16\"\n        },\n        {\n            \"name\": \"Menthol\",\n            \"smiles\": \"CC1CCC(C(C1)O)C(C)C\",\n            \"formula\": \"C10H20O\"\n        },\n        {\n            \"name\": \"Thymol\",\n            \"smiles\": \"CC1=CC(=C(C=C1)C(C)C)O\",\n            \"formula\": \"C10H14O\"\n        },\n        {\n            \"name\": \"Vanillin\",\n            \"smiles\": \"COC1=C(C=CC(=C1)C=O)O\",\n            \"formula\": \"C8H8O3\"\n        },\n        {\n            \"name\": \"Allyl isothiocyanate\",\n            \"smiles\": \"C=CCN=C=S\",\n            \"formula\": \"C4H5NS\"\n        },\n        {\n            \"name\": \"Safrole\",\n            \"smiles\": \"C=CC1=CC2=C(C=C1)OCO2\",\n            \"formula\": \"C10H10O2\"\n        },\n        {\n            \"name\": \"Zingerone\",\n            \"smiles\": \"COC1=CC(=CC(=C1)CC(=O)C)O\",\n            \"formula\": \"C11H14O3\"\n        },\n        {\n            \"name\": \"Cineole\",\n            \"smiles\": \"CC12CCC(CC1)(C(O2)C)C\",\n            \"formula\": \"C10H18O\"\n        },\n        {\n            \"name\": \"Cuminaldehyde\",\n            \"smiles\": \"CC(C)C1=CC=C(C=C1)C=O\",\n            \"formula\": \"C10H12O\"\n        },\n        {\n            \"name\": \"Pulegone\",\n            \"smiles\": \"CC1CCC(=C(C)C)C(=O)C1\",\n            \"formula\": \"C10H16O\"\n        },\n        {\n            \"name\": \"Estragole\",\n            \"smiles\": \"COC1=CC=C(C=C1)CC=C\",\n            \"formula\": \"C10H12O\"\n        },\n        {\n            \"name\": \"Linalool\",\n            \"smiles\": \"CC(=C)CCC(C)(C=C)O\",\n            \"formula\": \"C10H18O\"\n        },\n        {\n            \"name\": \"Geraniol\",\n            \"smiles\": \"CC(=C)CCC(=CCO)C\",\n            \"formula\": \"C10H18O\"\n        },\n        {\n            \"name\": \"Citral\",\n            \"smiles\": \"CC(=C)CCC(=CC=O)C\",\n            \"formula\": \"C10H16O\"\n        },\n        {\n            \"name\": \"Benzyl isothiocyanate\",\n            \"smiles\": \"C1=CC=C(C=C1)CN=C=S\",\n            \"formula\": \"C8H7NS\"\n        },\n        {\n            \"name\": \"Myristicin\",\n            \"smiles\": \"COC1=CC(=CC(=C1CC=C)OCC)O\",\n            \"formula\": \"C11H12O3\"\n        },\n        {\n            \"name\": \"Apiole\",\n            \"smiles\": \"COC1=CC(=CC(=C1OCC)CC=C)O\",\n            \"formula\": \"C12H14O4\"\n        },\n        {\n            \"name\": \"Phenylacetaldehyde\",\n            \"smiles\": \"C1=CC=C(C=C1)CC=O\",\n            \"formula\": \"C8H8O\"\n        },\n        {\n            \"name\": \"Fenchone\",\n            \"smiles\": \"CC1(C2CCC1(C(=O)C2)C)C\",\n            \"formula\": \"C10H16O\"\n        },\n        {\n            \"name\": \"Camphor\",\n            \"smiles\": \"CC1(C2CCC1(C(=O)C2)C)C\",\n            \"formula\": \"C10H16O\"\n        },\n        {\n            \"name\": \"Borneol\",\n            \"smiles\": \"CC1(C2CCC1(C(C2)O)C)C\",\n            \"formula\": \"C10H18O\"\n        },\n        {\n            \"name\": \"Isoeugenol\",\n            \"smiles\": \"COC1=C(C=CC(=C1)C=CCO)O\",\n            \"formula\": \"C10H12O2\"\n        },\n        {\n            \"name\": \"Methyl salicylate\",\n            \"smiles\": \"COC(=O)C1=CC=CC=C1O\",\n            \"formula\": \"C8H8O3\"\n        },\n        {\n            \"name\": \"Caryophyllene\",\n            \"smiles\": \"CC1=CCCC(=C)C2CC(C2CC1)(C)C\",\n            \"formula\": \"C15H24\"\n        }\n    ]\n}\n```",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1400,
+    "prompt_tokens": 177,
+    "total_tokens": 1577,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null,
+      "video_tokens": 0
+    },
+    "cost_rub": 0.0816789474,
+    "cost": 0.0816789474
+  }
+}

@@ -1,0 +1,5 @@
+﻿experiment,provider,topic,temperature,repeat,status,received,finish_reason,cost_rub
+main_DeepSeek_penicillins_a1,DeepSeek,penicillins,0.0,1,ok,30,stop,0.1215957895
+main_DeepSeek_spices_a1,DeepSeek,spices,0.0,1,ok,30,stop,0.0816789474
+main_DeepSeek_foaming_a1,DeepSeek,foaming,0.0,1,ok,30,stop,0.0957936842
+guided_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,ok,2,stop,0.0146189474

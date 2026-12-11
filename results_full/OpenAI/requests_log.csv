@@ -1,0 +1,11 @@
+﻿experiment,provider,topic,temperature,repeat,status,received,finish_reason,cost_rub
+main_OpenAI_penicillins_a1,OpenAI,penicillins,0.0,1,ok,30,stop,0.952712
+main_OpenAI_spices_a1,OpenAI,spices,0.0,1,ok,30,stop,0.582964
+main_OpenAI_foaming_a1,OpenAI,foaming,0.0,1,ok,29,stop,0.770683
+main_OpenAI_foaming_a2,OpenAI,foaming,0.0,1,ok,30,stop,0.789681
+temp_OpenAI_spices_T0.0_r2,OpenAI,spices,0.0,2,invalid_json,0,length,2.700828
+temp_OpenAI_spices_T0.0_r3,OpenAI,spices,0.0,3,invalid_json,0,length,2.700828
+temp_OpenAI_spices_T0.9_r1,OpenAI,spices,0.9,1,ok,30,stop,0.573878
+temp_OpenAI_spices_T0.9_r2,OpenAI,spices,0.9,2,ok,30,stop,0.58792
+temp_OpenAI_spices_T0.9_r3,OpenAI,spices,0.9,3,ok,30,stop,0.601962
+guided_OpenAI_penicillins,OpenAI,penicillins,0.0,1,ok,2,stop,0.087159

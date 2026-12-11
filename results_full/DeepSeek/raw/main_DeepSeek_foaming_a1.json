@@ -1,0 +1,37 @@
+{
+  "id": "main_DeepSeek_foaming_a1",
+  "provider": "DeepSeek",
+  "model": "deepseek/deepseek-v3.2",
+  "topic": "foaming",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "main",
+  "prompt": "Create a dataset of exactly 30 real, distinct molecules for this topic:\nIndividual chemically defined surfactants used as industrial foaming agents. Exclude antifoams, brands, mixtures and variable-length polymers. Use small molecules with a definite molecular formula.\nFor each molecule give its common English name, chemically correct isomeric SMILES, and molecular formula.\nPay special attention to ring closures, valence, stereochemistry and the correspondence between name and structure.\nUse compact SMILES, at most 200 characters per molecule. Do not write repeated polymer units or hypothetical derivatives.\nDo not count synonyms or salts of the same molecule as distinct examples. Do not invent compounds to fill the list.\nReturn only one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}\n",
+  "date_utc": "2026-12-08T14:02:15.200122+00:00",
+  "response_model": "deepseek/deepseek-v3.2",
+  "raw": "```json\n{\n    \"molecules\": [\n        {\n            \"name\": \"Sodium dodecyl sulfate\",\n            \"smiles\": \"CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C12H25NaO4S\"\n        },\n        {\n            \"name\": \"Cetyltrimethylammonium bromide\",\n            \"smiles\": \"CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-]\",\n            \"formula\": \"C19H42BrN\"\n        },\n        {\n            \"name\": \"Sodium lauryl ether sulfate\",\n            \"smiles\": \"CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C14H29NaO5S\"\n        },\n        {\n            \"name\": \"Dodecyl dimethylamine oxide\",\n            \"smiles\": \"CCCCCCCCCCCC[N+](C)(C)[O-]\",\n            \"formula\": \"C14H31NO\"\n        },\n        {\n            \"name\": \"Sodium decyl sulfate\",\n            \"smiles\": \"CCCCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C10H21NaO4S\"\n        },\n        {\n            \"name\": \"Tetradecyltrimethylammonium bromide\",\n            \"smiles\": \"CCCCCCCCCCCCCC[N+](C)(C)C.[Br-]\",\n            \"formula\": \"C17H38BrN\"\n        },\n        {\n            \"name\": \"Sodium octyl sulfate\",\n            \"smiles\": \"CCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C8H17NaO4S\"\n        },\n        {\n            \"name\": \"Lauroyl sarcosine\",\n            \"smiles\": \"CCCCCCCCCCCC(=O)N(C)CC(=O)O\",\n            \"formula\": \"C15H29NO3\"\n        },\n        {\n            \"name\": \"Sodium myristyl sulfate\",\n            \"smiles\": \"CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C14H29NaO4S\"\n        },\n        {\n            \"name\": \"Cocamidopropyl betaine\",\n            \"smiles\": \"CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]\",\n            \"formula\": \"C19H38N2O3\"\n        },\n        {\n            \"name\": \"Sodium hexadecyl sulfate\",\n            \"smiles\": \"CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C16H33NaO4S\"\n        },\n        {\n            \"name\": \"Dodecylbenzene sulfonic acid\",\n            \"smiles\": \"CCCCCCCCCCCCC1=CC=CC=C1S(=O)(=O)O\",\n            \"formula\": \"C18H30O3S\"\n        },\n        {\n            \"name\": \"Sodium dioctyl sulfosuccinate\",\n            \"smiles\": \"CCCCCCCCCOC(=O)CC(CC(=O)OCCCCCCCC)S(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C20H37NaO7S\"\n        },\n        {\n            \"name\": \"Lauryl dimethylamine\",\n            \"smiles\": \"CCCCCCCCCCCCN(C)C\",\n            \"formula\": \"C14H31N\"\n        },\n        {\n            \"name\": \"Sodium octanoate\",\n            \"smiles\": \"CCCCCCCC(=O)[O-].[Na+]\",\n            \"formula\": \"C8H15NaO2\"\n        },\n        {\n            \"name\": \"Dodecyltrimethylammonium chloride\",\n            \"smiles\": \"CCCCCCCCCCCC[N+](C)(C)C.[Cl-]\",\n            \"formula\": \"C15H34ClN\"\n        },\n        {\n            \"name\": \"Sodium decanoate\",\n            \"smiles\": \"CCCCCCCCCC(=O)[O-].[Na+]\",\n            \"formula\": \"C10H19NaO2\"\n        },\n        {\n            \"name\": \"Lauroyl ethanolamide\",\n            \"smiles\": \"CCCCCCCCCCCC(=O)NCCO\",\n            \"formula\": \"C14H29NO2\"\n        },\n        {\n            \"name\": \"Sodium laurate\",\n            \"smiles\": \"CCCCCCCCCCCC(=O)[O-].[Na+]\",\n            \"formula\": \"C12H23NaO2\"\n        },\n        {\n            \"name\": \"Octyl dimethylamine oxide\",\n            \"smiles\": \"CCCCCCCC[N+](C)(C)[O-]\",\n            \"formula\": \"C10H23NO\"\n        },\n        {\n            \"name\": \"Sodium tetradecyl sulfate\",\n            \"smiles\": \"CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C14H29NaO4S\"\n        },\n        {\n            \"name\": \"Decyltrimethylammonium bromide\",\n            \"smiles\": \"CCCCCCCCCC[N+](C)(C)C.[Br-]\",\n            \"formula\": \"C13H30BrN\"\n        },\n        {\n            \"name\": \"Sodium dodecylbenzenesulfonate\",\n            \"smiles\": \"CCCCCCCCCCCCC1=CC=CC=C1S(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C18H29NaO3S\"\n        },\n        {\n            \"name\": \"Lauroyl diethanolamide\",\n            \"smiles\": \"CCCCCCCCCCCC(=O)N(CCO)CCO\",\n            \"formula\": \"C16H33NO3\"\n        },\n        {\n            \"name\": \"Sodium octyl sulfonate\",\n            \"smiles\": \"CCCCCCCCS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C8H17NaO3S\"\n        },\n        {\n            \"name\": \"Hexadecyltrimethylammonium chloride\",\n            \"smiles\": \"CCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-]\",\n            \"formula\": \"C19H42ClN\"\n        },\n        {\n            \"name\": \"Sodium decanesulfonate\",\n            \"smiles\": \"CCCCCCCCCCS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C10H21NaO3S\"\n        },\n        {\n            \"name\": \"Lauroyl isopropanolamide\",\n            \"smiles\": \"CCCCCCCCCCCC(=O)NC(C)CO\",\n            \"formula\": \"C15H31NO2\"\n        },\n        {\n            \"name\": \"Sodium dodecanesulfonate\",\n            \"smiles\": \"CCCCCCCCCCCCS(=O)(=O)[O-].[Na+]\",\n            \"formula\": \"C12H25NaO3S\"\n        },\n        {\n            \"name\": \"Octadecyltrimethylammonium chloride\",\n            \"smiles\": \"CCCCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-]\",\n            \"formula\": \"C21H46ClN\"\n        }\n    ]\n}\n```",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1654,
+    "prompt_tokens": 190,
+    "total_tokens": 1844,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null,
+      "video_tokens": 0
+    },
+    "cost_rub": 0.0957936842,
+    "cost": 0.0957936842
+  }
+}

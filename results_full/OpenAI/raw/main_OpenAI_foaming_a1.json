@@ -1,0 +1,35 @@
+{
+  "id": "main_OpenAI_foaming_a1",
+  "provider": "OpenAI",
+  "model": "openai/gpt-4.1-mini",
+  "topic": "foaming",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "main",
+  "prompt": "Create a dataset of exactly 30 real, distinct molecules for this topic:\nIndividual chemically defined surfactants used as industrial foaming agents. Exclude antifoams, brands, mixtures and variable-length polymers. Use small molecules with a definite molecular formula.\nFor each molecule give its common English name, chemically correct isomeric SMILES, and molecular formula.\nPay special attention to ring closures, valence, stereochemistry and the correspondence between name and structure.\nUse compact SMILES, at most 200 characters per molecule. Do not write repeated polymer units or hypothetical derivatives.\nDo not count synonyms or salts of the same molecule as distinct examples. Do not invent compounds to fill the list.\nReturn only one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}\n",
+  "date_utc": "2026-12-08T14:01:16.154648+00:00",
+  "response_model": "openai/gpt-4.1-mini",
+  "raw": "{\n  \"molecules\": [\n    {\n      \"name\": \"Sodium dodecyl sulfate\",\n      \"smiles\": \"CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C12H25NaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauryl ether sulfate (monomer)\",\n      \"smiles\": \"CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H29NaO5S\"\n    },\n    {\n      \"name\": \"Sodium cocoyl isethionate\",\n      \"smiles\": \"CCCCCCC(C)CCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C15H29NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl sarcosinate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N(C)CC([O-])=O.[Na+]\",\n      \"formula\": \"C15H28NNaO3\"\n    },\n    {\n      \"name\": \"Sodium stearoyl glutamate\",\n      \"smiles\": \"CCCCCCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+].[Na+]\",\n      \"formula\": \"C21H37NNa2O6\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauryl sulfoacetate\",\n      \"smiles\": \"CCCCCCCCCCCCOS(=O)(=O)CC([O-])=O.[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauryl sulfonate\",\n      \"smiles\": \"CCCCCCCCCCCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C12H25NaO3S\"\n    },\n    {\n      \"name\": \"Sodium lauryl phosphate\",\n      \"smiles\": \"CCCCCCCCCCCCOP(=O)([O-])[O-].[Na+].[Na+]\",\n      \"formula\": \"C12H24Na2O4P\"\n    },\n    {\n      \"name\": \"Sodium lauroyl lactylate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCC(C(=O)[O-])O.[Na+]\",\n      \"formula\": \"C15H27NaO5\"\n    },\n    {\n      \"name\": \"Sodium lauroyl glutamate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+].[Na+]\",\n      \"formula\": \"C16H28NNa2O5\"\n    },\n    {\n      \"name\": \"Sodium lauroyl sarcosinate methyl ester\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N(C)CC(=O)OC.[Na+]\",\n      \"formula\": \"C16H31NO3Na\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl taurate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl taurinate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    }\n  ]\n}",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1823,
+    "prompt_tokens": 171,
+    "total_tokens": 1994,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "cost_rub": 0.770683,
+    "cost": 0.770683
+  }
+}

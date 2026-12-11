@@ -1,0 +1,35 @@
+{
+  "id": "main_OpenAI_foaming_a2",
+  "provider": "OpenAI",
+  "model": "openai/gpt-4.1-mini",
+  "topic": "foaming",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "main",
+  "prompt": "Create a dataset of exactly 30 real, distinct molecules for this topic:\nIndividual chemically defined surfactants used as industrial foaming agents. Exclude antifoams, brands, mixtures and variable-length polymers. Use small molecules with a definite molecular formula.\nFor each molecule give its common English name, chemically correct isomeric SMILES, and molecular formula.\nPay special attention to ring closures, valence, stereochemistry and the correspondence between name and structure.\nUse compact SMILES, at most 200 characters per molecule. Do not write repeated polymer units or hypothetical derivatives.\nDo not count synonyms or salts of the same molecule as distinct examples. Do not invent compounds to fill the list.\nReturn only one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}\n",
+  "date_utc": "2026-12-08T14:01:41.943429+00:00",
+  "response_model": "openai/gpt-4.1-mini",
+  "raw": "{\n  \"molecules\": [\n    {\n      \"name\": \"Sodium dodecyl sulfate\",\n      \"smiles\": \"CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C12H25NaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauryl ether sulfate (monomer)\",\n      \"smiles\": \"CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H29NaO5S\"\n    },\n    {\n      \"name\": \"Sodium cocoyl isethionate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)OSCCO[S-].[Na+]\",\n      \"formula\": \"C15H31NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl sarcosinate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N(C)CC([O-])[Na+]\",\n      \"formula\": \"C14H26NNaO3\"\n    },\n    {\n      \"name\": \"Sodium lauryl sulfoacetate\",\n      \"smiles\": \"CCCCCCCCCCCCOCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium myreth sulfate (monomer)\",\n      \"smiles\": \"CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C16H33NaO6S\"\n    },\n    {\n      \"name\": \"Sodium olefin sulfonate (C14-16)\",\n      \"smiles\": \"CCCCCCCC=CCCCCCOS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H27NaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl glutamate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+]\",\n      \"formula\": \"C15H26NNa2O5\"\n    },\n    {\n      \"name\": \"Sodium cocoyl glutamate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+]\",\n      \"formula\": \"C16H30NNa2O5\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+]\",\n      \"formula\": \"C15H32NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium cocoyl methyl isethionate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)OSCC[N+](C)(C)C.[Na+]\",\n      \"formula\": \"C16H34NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauryl sulfosuccinate\",\n      \"smiles\": \"CCCCCCCCCCCCOS(=O)(=O)CC(C(=O)[O-])C([O-])=O.[Na+]\",\n      \"formula\": \"C14H26NaO7S\"\n    },\n    {\n      \"name\": \"Sodium cocoyl sarcosinate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)N(C)CC([O-])[Na+]\",\n      \"formula\": \"C15H28NNaO3\"\n    },\n    {\n      \"name\": \"Sodium lauroyl lactylate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCC(C(=O)[O-])O.[Na+]\",\n      \"formula\": \"C15H27NaO5\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl taurate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H28NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium cocoyl methyl taurate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)NCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C15H32NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl sarcosinate methyl ester\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N(C)CCOC.[Na+]\",\n      \"formula\": \"C15H31NNaO3\"\n    },\n    {\n      \"name\": \"Sodium lauroyl glutamate methyl ester\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)OC.[Na+]\",\n      \"formula\": \"C16H29NNaO5\"\n    },\n    {\n      \"name\": \"Sodium lauroyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OSCCO[S-].[Na+]\",\n      \"formula\": \"C14H27NaO5S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl sarcosinate methyl ester\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N(C)CCOC.[Na+]\",\n      \"formula\": \"C15H31NNaO3\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+]\",\n      \"formula\": \"C15H32NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl taurate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C14H28NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl glutamate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+]\",\n      \"formula\": \"C15H26NNa2O5\"\n    },\n    {\n      \"name\": \"Sodium cocoyl glutamate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+]\",\n      \"formula\": \"C16H30NNa2O5\"\n    },\n    {\n      \"name\": \"Sodium lauroyl sarcosinate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)N(C)CC([O-])[Na+]\",\n      \"formula\": \"C14H26NNaO3\"\n    },\n    {\n      \"name\": \"Sodium cocoyl sarcosinate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)N(C)CC([O-])[Na+]\",\n      \"formula\": \"C15H28NNaO3\"\n    },\n    {\n      \"name\": \"Sodium lauroyl methyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+]\",\n      \"formula\": \"C15H32NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium cocoyl methyl isethionate\",\n      \"smiles\": \"CCCCCCC(C)CCCC(=O)OSCC[N+](C)(C)C.[Na+]\",\n      \"formula\": \"C16H34NNaO4S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl sulfosuccinate\",\n      \"smiles\": \"CCCCCCCCCCCCOS(=O)(=O)CC(C(=O)[O-])C([O-])=O.[Na+]\",\n      \"formula\": \"C14H26NaO7S\"\n    },\n    {\n      \"name\": \"Sodium lauroyl lactylate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCC(C(=O)[O-])O.[Na+]\",\n      \"formula\": \"C15H27NaO5\"\n    }\n  ]\n}",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1869,
+    "prompt_tokens": 171,
+    "total_tokens": 2040,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "cost_rub": 0.789681,
+    "cost": 0.789681
+  }
+}

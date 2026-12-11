@@ -1,0 +1,91 @@
+﻿experiment,provider,topic,temperature,repeat,number,name,smiles,formula,valid,canonical_smiles,rdkit_formula,formula_ok,penam_ok,pubchem_status,suspect
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,1,Penicillin G,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3,C16H18N2O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3)C(=O)N2C1=O,C15H16N2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,2,Penicillin V,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(OC)cc3,C16H18N2O5S,True,COc1ccc(CC(=O)N[C@H]2C(=O)N3C(=O)C(C)(C)S[C@@H]23)cc1,C16H18N2O4S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,3,Benzylpenicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3,C16H18N2O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3)C(=O)N2C1=O,C15H16N2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,4,Phenethicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)CCc3ccccc3,C17H20N2O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)CCc3ccccc3)C(=O)N2C1=O,C16H18N2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,5,Benzathine penicillin G,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3,C16H18N2O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3)C(=O)N2C1=O,C15H16N2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,6,Benzylpenicillin sulfoxide,CC1(C)S(=O)[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3,C16H18N2O5S,True,CC1(C)C(=O)N2C(=O)[C@H](NC(=O)Cc3ccccc3)[C@@H]2S1=O,C15H16N2O4S,False,True,not_found,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,7,Benzylpenicillin sulfone,CC1(C)S(=O)(=O)[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3,C16H18N2O6S,True,CC1(C)C(=O)N2C(=O)[C@H](NC(=O)Cc3ccccc3)[C@@H]2S1(=O)=O,C15H16N2O5S,False,True,not_found,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,8,Methicillin,COc1ccc(C(=O)NC2[C@@H]3SC[C@@H]2N3C(=O)[C@@H](NC(=O)C)C(C)C)cc1,C17H20N2O6S,True,COc1ccc(C(=O)NC2[C@@H]3CS[C@@H]2N3C(=O)[C@@H](NC(C)=O)C(C)C)cc1,C19H25N3O4S,False,False,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,9,Oxacillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(Cl)cccc3O,C19H19ClN2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)c3c(O)cccc3Cl)C(=O)N2C1=O,C14H13ClN2O4S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,10,Cloxacillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(Cl)cccc3Cl,C19H18Cl2N2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)c3c(Cl)cccc3Cl)C(=O)N2C1=O,C14H12Cl2N2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,11,Dicloxacillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(Cl)ccc(Cl)c3Cl,C19H17Cl3N2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)c3c(Cl)ccc(Cl)c3Cl)C(=O)N2C1=O,C14H11Cl3N2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,12,Flucloxacillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)c3c(F)ccc(Cl)c3Cl,C19H17Cl2FN2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)c3c(F)ccc(Cl)c3Cl)C(=O)N2C1=O,C14H11Cl2FN2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,13,Ampicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3N,C16H19N3O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3N)C(=O)N2C1=O,C15H17N3O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,14,Amoxicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(O)cc3N,C16H19N3O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccc(O)cc3N)C(=O)N2C1=O,C15H17N3O4S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,15,Carbenicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(=O)oc3,C17H18N2O6S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccc(=O)oc3)C(=O)N2C1=O,C14H14N2O5S,False,True,api_error,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,16,Carindacillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(=O)oc3OC,C18H20N2O7S,True,COc1oc(=O)ccc1CC(=O)N[C@H]1C(=O)N2C(=O)C(C)(C)S[C@@H]12,C15H16N2O6S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,17,Hetacillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3OCCO,C18H21N3O6S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3OCCO)C(=O)N2C1=O,C17H20N2O5S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,18,Metampicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3NC,C17H21N3O4S,True,CNc1ccccc1CC(=O)N[C@H]1C(=O)N2C(=O)C(C)(C)S[C@@H]12,C16H19N3O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,19,Pheneticillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)CCc3ccccc3O,C17H20N2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)CCc3ccccc3O)C(=O)N2C1=O,C16H18N2O4S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,20,Propicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)CCC,C13H18N2O4S,True,CCCC(=O)N[C@H]1C(=O)N2C(=O)C(C)(C)S[C@@H]12,C11H16N2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,21,Sulbenicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(S)cc3,C15H18N2O4S2,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccc(S)cc3)C(=O)N2C1=O,C15H16N2O3S2,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,22,Ticarcillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(S(=O)(=O)O)cc3,C16H17N2O6S2,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccc(S(=O)(=O)O)cc3)C(=O)N2C1=O,C15H16N2O6S2,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,23,Clometocillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(Cl)cc3O,C16H18ClN2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccc(Cl)cc3O)C(=O)N2C1=O,C15H15ClN2O4S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,24,Mecillinam,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)C(C)N,C12H17N3O4S,True,CC(N)C(=O)N[C@H]1C(=O)N2C(=O)C(C)(C)S[C@@H]12,C10H15N3O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,25,Azidocillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3N=[N+]=[N-],C16H18N5O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3N=[N+]=[N-])C(=O)N2C1=O,C15H15N5O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,26,Phenoxymethylpenicillin,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)COc3ccccc3,C16H18N2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)COc3ccccc3)C(=O)N2C1=O,C15H16N2O4S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,27,Penicillin O,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3O,C16H18N2O5S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3O)C(=O)N2C1=O,C15H16N2O4S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,28,Penicillin N,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccccc3N,C16H18N3O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccccc3N)C(=O)N2C1=O,C15H17N3O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,29,Penicillin F,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(F)cc3,C16H17FN2O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccc(F)cc3)C(=O)N2C1=O,C15H15FN2O3S,False,True,structure_mismatch,True
+main_OpenAI_penicillins,OpenAI,penicillins,0.0,1,30,Penicillin K,CC1(C)S[C@@H]2N(C1=O)C(=O)[C@@H]2NC(=O)Cc3ccc(Cl)cc3,C16H17ClN2O4S,True,CC1(C)S[C@H]2[C@@H](NC(=O)Cc3ccc(Cl)cc3)C(=O)N2C1=O,C15H15ClN2O3S,False,True,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,1,Eugenol,COc1cc(CC=C)ccc1O,C10H12O2,True,C=CCc1ccc(O)c(OC)c1,C10H12O2,True,,match,False
+main_OpenAI_spices,OpenAI,spices,0.0,1,2,Cinnamaldehyde,O=CC=CC1=CC=CC=C1,C9H8O,True,O=CC=Cc1ccccc1,C9H8O,True,,stereo_difference,False
+main_OpenAI_spices,OpenAI,spices,0.0,1,3,Capsaicin,CC(C)CCCC(C)NCC(=O)Oc1ccc(O)c(O)c1,C18H27NO3,True,CC(C)CCCC(C)NCC(=O)Oc1ccc(O)c(O)c1,C16H25NO4,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,4,Piperine,COC1=CC=CC=C1C=CC=CC2=CC=CC=C2N3CCC(CC3)C=O,C17H19NO3,True,COc1ccccc1C=CC=Cc1ccccc1N1CCC(C=O)CC1,C23H25NO2,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,5,Carvacrol,CC1=CC(=CC=C1O)C,C10H14O,True,Cc1ccc(O)c(C)c1,C8H10O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,6,Thymol,CC1=CC(=CC=C1O)C,C10H14O,True,Cc1ccc(O)c(C)c1,C8H10O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,7,Linalool,CC(C)=CCC(C)(O)C=C,C10H18O,True,C=CC(C)(O)CC=C(C)C,C9H16O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,8,Anethole,COC=CC=CC1=CC=CC=C1,C10H12O,True,COC=CC=Cc1ccccc1,C11H12O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,9,Safrole,COC1=CC=CC2=C1OCC2,C10H10O2,True,COc1cccc2c1OCC2,C9H10O2,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,10,Myristicin,COC1=CC=C(C=C1)CC=CC=C,C11H12O3,True,C=CC=CCc1ccc(OC)cc1,C12H14O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,11,Menthol,CC(C)C1CCC(C)CC1O,C10H20O,True,CC1CCC(C(C)C)C(O)C1,C10H20O,True,,match,False
+main_OpenAI_spices,OpenAI,spices,0.0,1,12,Camphor,CC1CCC2C(C1)C(=O)C2,C10H16O,True,CC1CCC2CC(=O)C2C1,C9H14O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,13,Caryophyllene,CC1=CCC2CC1CCC2=C,C15H24,True,C=C1CCC2CC1CC=C2C,C11H16,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,14,Eucalyptol,CC1CCC2(C1)OCC2,C10H18O,True,CC1CCC2(CCO2)C1,C8H14O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,15,Gingerol,CCCCCC(C)C(O)CC=O,C17H26O4,True,CCCCCC(C)C(O)CC=O,C10H20O2,False,,api_error,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,16,Zingerone,CC(=O)CCC1=CC=CC=C1,C11H14O2,True,CC(=O)CCc1ccccc1,C10H12O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,17,Curcumin,COC1=CC=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC=CC=C2OC,C21H20O6,True,COc1cccc(C=CC(=O)CC(=O)C=Cc2ccccc2OC)c1,C21H20O4,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,18,Safranal,CC=CC=CC=O,C10H14O,True,CC=CC=CC=O,C6H8O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,19,Allyl isothiocyanate,C=CCN=C=S,C4H5NS,True,C=CCN=C=S,C4H5NS,True,,match,False
+main_OpenAI_spices,OpenAI,spices,0.0,1,20,Methyl chavicol (Estragole),COC1=CC=CC=C1C=C,C10H12O,True,C=Cc1ccccc1OC,C9H10O,False,,not_found,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,21,Thymol methyl ether,COC1=CC(=CC=C1C)C,C11H16O,True,COc1cc(C)ccc1C,C9H12O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,22,Cinnamyl alcohol,OC/C=C/C1=CC=CC=C1,C9H10O,True,OC/C=C/c1ccccc1,C9H10O,True,,match,False
+main_OpenAI_spices,OpenAI,spices,0.0,1,23,Beta-caryophyllene oxide,CC1=CCC2C(C1)C3OC2C3,C15H24O,True,CC1=CCC2C3CC(O3)C2C1,C10H14O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,24,Eugenol acetate,CC(=O)OC1=CC=CC(CC=C)C1O,C12H14O3,True,C=CCC1C=CC=C(OC(C)=O)C1O,C11H14O3,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,25,Isoeugenol,COC1=CC=CC=C1C=CC=C,C10H12O2,True,C=CC=Cc1ccccc1OC,C11H12O,False,,api_error,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,26,Safrole,COC1=CC=CC2=C1OCC2,C10H10O2,True,COc1cccc2c1OCC2,C9H10O2,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,27,Piperitone,CC1=CCC(=O)C(C)C1,C10H16O,True,CC1=CCC(=O)C(C)C1,C8H12O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,28,Carvone,CC1=CCC(=O)C=C1,C10H14O,True,CC1=CCC(=O)C=C1,C7H8O,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,29,Limonene,CC1=CCC(CC1)C=C,C10H16,True,C=CC1CC=C(C)CC1,C9H14,False,,structure_mismatch,True
+main_OpenAI_spices,OpenAI,spices,0.0,1,30,Trans-anethole,COC1=CC=CC=C1C=CC=C,C10H12O,True,C=CC=Cc1ccccc1OC,C11H12O,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,1,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,True,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,True,,match,False
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,2,Sodium lauryl ether sulfate (monomer),CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,True,CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,True,,api_error,False
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,3,Sodium cocoyl isethionate,CCCCCCC(C)CCCC(=O)OSCCO[S-].[Na+],C15H31NaO5S,True,CCCCCCC(C)CCCC(=O)OSCCO[S-].[Na+],C14H27NaO3S2,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,4,Sodium lauroyl sarcosinate,CCCCCCCCCCCCC(=O)N(C)CC([O-])[Na+],C14H26NNaO3,True,CCCCCCCCCCCCC(=O)N(C)C[CH]([O-])[Na+],C16H31NNaO2,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,5,Sodium lauryl sulfoacetate,CCCCCCCCCCCCOCCS(=O)(=O)[O-].[Na+],C14H27NaO5S,True,CCCCCCCCCCCCOCCS(=O)(=O)[O-].[Na+],C14H29NaO4S,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,6,Sodium myreth sulfate (monomer),CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],C16H33NaO6S,True,CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],C16H33NaO6S,True,,not_found,False
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,7,Sodium olefin sulfonate (C14-16),CCCCCCCC=CCCCCCOS(=O)(=O)[O-].[Na+],C14H27NaO4S,True,CCCCCCCC=CCCCCCOS(=O)(=O)[O-].[Na+],C14H27NaO4S,True,,not_found,False
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,8,Sodium lauroyl glutamate,CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C15H26NNa2O5,True,CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C18H31NNaO5-,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,9,Sodium cocoyl glutamate,CCCCCCC(C)CCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C16H30NNa2O5,True,CCCCCCC(C)CCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C17H29NNaO5-,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,10,Sodium lauroyl methyl isethionate,CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+],C15H32NNaO4S,True,CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+],C18H38NNaO2S+2,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,11,Sodium cocoyl methyl isethionate,CCCCCCC(C)CCCC(=O)OSCC[N+](C)(C)C.[Na+],C16H34NNaO4S,True,CCCCCCC(C)CCCC(=O)OSCC[N+](C)(C)C.[Na+],C17H36NNaO2S+2,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,12,Sodium lauryl sulfosuccinate,CCCCCCCCCCCCOS(=O)(=O)CC(C(=O)[O-])C([O-])=O.[Na+],C14H26NaO7S,True,CCCCCCCCCCCCOS(=O)(=O)CC(C(=O)[O-])C(=O)[O-].[Na+],C16H28NaO7S-,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,13,Sodium cocoyl sarcosinate,CCCCCCC(C)CCCC(=O)N(C)CC([O-])[Na+],C15H28NNaO3,True,CCCCCCC(C)CCCC(=O)N(C)C[CH]([O-])[Na+],C15H29NNaO2,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,14,Sodium lauroyl lactylate,CCCCCCCCCCCCC(=O)OCC(C(=O)[O-])O.[Na+],C15H27NaO5,True,CCCCCCCCCCCCC(=O)OCC(O)C(=O)[O-].[Na+],C16H29NaO5,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,15,Sodium lauroyl methyl taurate,CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+],C14H28NNaO4S,True,CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+],C15H30NNaO4S,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,16,Sodium cocoyl methyl taurate,CCCCCCC(C)CCCC(=O)NCCS(=O)(=O)[O-].[Na+],C15H32NNaO4S,True,CCCCCCC(C)CCCC(=O)NCCS(=O)(=O)[O-].[Na+],C14H28NNaO4S,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,17,Sodium lauroyl sarcosinate methyl ester,CCCCCCCCCCCCC(=O)N(C)CCOC.[Na+],C15H31NNaO3,True,CCCCCCCCCCCCC(=O)N(C)CCOC.[Na+],C17H35NNaO2+,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,18,Sodium lauroyl glutamate methyl ester,CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)OC.[Na+],C16H29NNaO5,True,CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)OC.[Na+],C19H35NNaO5+,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,19,Sodium lauroyl isethionate,CCCCCCCCCCCCC(=O)OSCCO[S-].[Na+],C14H27NaO5S,True,CCCCCCCCCCCCC(=O)OSCCO[S-].[Na+],C15H29NaO3S2,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,20,Sodium lauroyl sarcosinate methyl ester,CCCCCCCCCCCCC(=O)N(C)CCOC.[Na+],C15H31NNaO3,True,CCCCCCCCCCCCC(=O)N(C)CCOC.[Na+],C17H35NNaO2+,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,21,Sodium lauroyl methyl isethionate,CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+],C15H32NNaO4S,True,CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+],C18H38NNaO2S+2,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,22,Sodium lauroyl methyl taurate,CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+],C14H28NNaO4S,True,CCCCCCCCCCCCC(=O)NCCS(=O)(=O)[O-].[Na+],C15H30NNaO4S,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,23,Sodium lauroyl glutamate,CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C15H26NNa2O5,True,CCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C18H31NNaO5-,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,24,Sodium cocoyl glutamate,CCCCCCC(C)CCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C16H30NNa2O5,True,CCCCCCC(C)CCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-].[Na+],C17H29NNaO5-,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,25,Sodium lauroyl sarcosinate,CCCCCCCCCCCCC(=O)N(C)CC([O-])[Na+],C14H26NNaO3,True,CCCCCCCCCCCCC(=O)N(C)C[CH]([O-])[Na+],C16H31NNaO2,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,26,Sodium cocoyl sarcosinate,CCCCCCC(C)CCCC(=O)N(C)CC([O-])[Na+],C15H28NNaO3,True,CCCCCCC(C)CCCC(=O)N(C)C[CH]([O-])[Na+],C15H29NNaO2,False,,structure_mismatch,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,27,Sodium lauroyl methyl isethionate,CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+],C15H32NNaO4S,True,CCCCCCCCCCCCC(=O)OSCC[N+](C)(C)C.[Na+],C18H38NNaO2S+2,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,28,Sodium cocoyl methyl isethionate,CCCCCCC(C)CCCC(=O)OSCC[N+](C)(C)C.[Na+],C16H34NNaO4S,True,CCCCCCC(C)CCCC(=O)OSCC[N+](C)(C)C.[Na+],C17H36NNaO2S+2,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,29,Sodium lauroyl sulfosuccinate,CCCCCCCCCCCCOS(=O)(=O)CC(C(=O)[O-])C([O-])=O.[Na+],C14H26NaO7S,True,CCCCCCCCCCCCOS(=O)(=O)CC(C(=O)[O-])C(=O)[O-].[Na+],C16H28NaO7S-,False,,not_found,True
+main_OpenAI_foaming,OpenAI,foaming,0.0,1,30,Sodium lauroyl lactylate,CCCCCCCCCCCCC(=O)OCC(C(=O)[O-])O.[Na+],C15H27NaO5,True,CCCCCCCCCCCCC(=O)OCC(O)C(=O)[O-].[Na+],C16H29NaO5,False,,structure_mismatch,True

@@ -1,0 +1,1326 @@
+{
+  "ethanol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 702,
+        "MolecularFormula": "C2H6O",
+        "SMILES": "CCO"
+      }
+    ]
+  },
+  "penicillin g": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5904,
+        "MolecularFormula": "C16H18N2O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C"
+      }
+    ]
+  },
+  "penicillin v": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6869,
+        "MolecularFormula": "C16H18N2O5S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)COC3=CC=CC=C3)C(=O)O)C"
+      }
+    ]
+  },
+  "ampicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6249,
+        "MolecularFormula": "C16H19N3O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)O)C"
+      }
+    ]
+  },
+  "benzylpenicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5904,
+        "MolecularFormula": "C16H18N2O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C"
+      }
+    ]
+  },
+  "phenethicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 272833,
+        "MolecularFormula": "C17H20N2O5S",
+        "SMILES": "CC(C(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O)OC3=CC=CC=C3"
+      }
+    ]
+  },
+  "benzathine penicillin g": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 15232,
+        "MolecularFormula": "C48H56N6O8S2",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C.CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C.C1=CC=C(C=C1)CNCCNCC2=CC=CC=C2"
+      }
+    ]
+  },
+  "benzylpenicillin sulfoxide": {
+    "status": "not_found",
+    "properties": []
+  },
+  "benzylpenicillin sulfone": {
+    "status": "not_found",
+    "properties": []
+  },
+  "methicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6087,
+        "MolecularFormula": "C17H20N2O6S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C3=C(C=CC=C3OC)OC)C(=O)O)C"
+      }
+    ]
+  },
+  "oxacillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6196,
+        "MolecularFormula": "C19H19N3O5S",
+        "SMILES": "CC1=C(C(=NO1)C2=CC=CC=C2)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O"
+      }
+    ]
+  },
+  "cloxacillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6098,
+        "MolecularFormula": "C19H18ClN3O5S",
+        "SMILES": "CC1=C(C(=NO1)C2=CC=CC=C2Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O"
+      }
+    ]
+  },
+  "dicloxacillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 18381,
+        "MolecularFormula": "C19H17Cl2N3O5S",
+        "SMILES": "CC1=C(C(=NO1)C2=C(C=CC=C2Cl)Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O"
+      }
+    ]
+  },
+  "flucloxacillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 21319,
+        "MolecularFormula": "C19H17ClFN3O5S",
+        "SMILES": "CC1=C(C(=NO1)C2=C(C=CC=C2Cl)F)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O"
+      }
+    ]
+  },
+  "amoxicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 33613,
+        "MolecularFormula": "C16H19N3O5S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C"
+      }
+    ]
+  },
+  "carbenicillin": {
+    "status": "api_error",
+    "properties": []
+  },
+  "carindacillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 93184,
+        "MolecularFormula": "C26H26N2O6S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)OC4=CC5=C(CCC5)C=C4)C(=O)O)C"
+      }
+    ]
+  },
+  "hetacillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 443387,
+        "MolecularFormula": "C19H23N3O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)N3C(=O)[C@H](NC3(C)C)C4=CC=CC=C4)C(=O)O)C"
+      }
+    ]
+  },
+  "metampicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6713928,
+        "MolecularFormula": "C17H19N3O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N=C)C(=O)O)C"
+      }
+    ]
+  },
+  "pheneticillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 272833,
+        "MolecularFormula": "C17H20N2O5S",
+        "SMILES": "CC(C(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O)OC3=CC=CC=C3"
+      }
+    ]
+  },
+  "propicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 92879,
+        "MolecularFormula": "C18H22N2O5S",
+        "SMILES": "CCC(C(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O)OC3=CC=CC=C3"
+      }
+    ]
+  },
+  "sulbenicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 20055036,
+        "MolecularFormula": "C16H18N2O7S2",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)S(=O)(=O)O)C(=O)O)C"
+      }
+    ]
+  },
+  "ticarcillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 36921,
+        "MolecularFormula": "C15H16N2O6S2",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CSC=C3)C(=O)O)C(=O)O)C"
+      }
+    ]
+  },
+  "clometocillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 71807,
+        "MolecularFormula": "C17H18Cl2N2O5S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC(=C(C=C3)Cl)Cl)OC)C(=O)O)C"
+      }
+    ]
+  },
+  "mecillinam": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 36273,
+        "MolecularFormula": "C15H23N3O3S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)N=CN3CCCCCC3)C(=O)O)C"
+      }
+    ]
+  },
+  "azidocillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 15574941,
+        "MolecularFormula": "C16H17N5O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N=[N+]=[N-])C(=O)O)C"
+      }
+    ]
+  },
+  "phenoxymethylpenicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6869,
+        "MolecularFormula": "C16H18N2O5S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)COC3=CC=CC=C3)C(=O)O)C"
+      }
+    ]
+  },
+  "penicillin o": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 71365,
+        "MolecularFormula": "C13H18N2O4S2",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CSCC=C)C(=O)O)C"
+      }
+    ]
+  },
+  "penicillin n": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 71724,
+        "MolecularFormula": "C14H21N3O6S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CCC[C@H](C(=O)O)N)C(=O)O)C"
+      }
+    ]
+  },
+  "penicillin f": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6438232,
+        "MolecularFormula": "C14H20N2O4S",
+        "SMILES": "CC/C=C/CC(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O"
+      }
+    ]
+  },
+  "penicillin k": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 12314049,
+        "MolecularFormula": "C16H26N2O4S",
+        "SMILES": "CCCCCCCC(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O"
+      }
+    ]
+  },
+  "eugenol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 3314,
+        "MolecularFormula": "C10H12O2",
+        "SMILES": "COC1=C(C=CC(=C1)CC=C)O"
+      }
+    ]
+  },
+  "cinnamaldehyde": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 637511,
+        "MolecularFormula": "C9H8O",
+        "SMILES": "C1=CC=C(C=C1)/C=C/C=O"
+      }
+    ]
+  },
+  "capsaicin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 1548943,
+        "MolecularFormula": "C18H27NO3",
+        "SMILES": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC"
+      }
+    ]
+  },
+  "piperine": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 638024,
+        "MolecularFormula": "C17H19NO3",
+        "SMILES": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3"
+      }
+    ]
+  },
+  "carvacrol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 10364,
+        "MolecularFormula": "C10H14O",
+        "SMILES": "CC1=C(C=C(C=C1)C(C)C)O"
+      }
+    ]
+  },
+  "thymol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6989,
+        "MolecularFormula": "C10H14O",
+        "SMILES": "CC1=CC(=C(C=C1)C(C)C)O"
+      }
+    ]
+  },
+  "linalool": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6549,
+        "MolecularFormula": "C10H18O",
+        "SMILES": "CC(=CCCC(C)(C=C)O)C"
+      }
+    ]
+  },
+  "anethole": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 637563,
+        "MolecularFormula": "C10H12O",
+        "SMILES": "C/C=C/C1=CC=C(C=C1)OC"
+      }
+    ]
+  },
+  "safrole": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5144,
+        "MolecularFormula": "C10H10O2",
+        "SMILES": "C=CCC1=CC2=C(C=C1)OCO2"
+      }
+    ]
+  },
+  "myristicin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 4276,
+        "MolecularFormula": "C11H12O3",
+        "SMILES": "COC1=CC(=CC2=C1OCO2)CC=C"
+      }
+    ]
+  },
+  "menthol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 1254,
+        "MolecularFormula": "C10H20O",
+        "SMILES": "CC1CCC(C(C1)O)C(C)C"
+      }
+    ]
+  },
+  "camphor": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 2537,
+        "MolecularFormula": "C10H16O",
+        "SMILES": "CC1(C2CCC1(C(=O)C2)C)C"
+      }
+    ]
+  },
+  "caryophyllene": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5281515,
+        "MolecularFormula": "C15H24",
+        "SMILES": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C"
+      }
+    ]
+  },
+  "eucalyptol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 2758,
+        "MolecularFormula": "C10H18O",
+        "SMILES": "CC1(C2CCC(O1)(CC2)C)C"
+      }
+    ]
+  },
+  "gingerol": {
+    "status": "api_error",
+    "properties": []
+  },
+  "zingerone": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 31211,
+        "MolecularFormula": "C11H14O3",
+        "SMILES": "CC(=O)CCC1=CC(=C(C=C1)O)OC"
+      }
+    ]
+  },
+  "curcumin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 969516,
+        "MolecularFormula": "C21H20O6",
+        "SMILES": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O"
+      }
+    ]
+  },
+  "safranal": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 61041,
+        "MolecularFormula": "C10H14O",
+        "SMILES": "CC1=C(C(CC=C1)(C)C)C=O"
+      }
+    ]
+  },
+  "allyl isothiocyanate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5971,
+        "MolecularFormula": "C4H5NS",
+        "SMILES": "C=CCN=C=S"
+      }
+    ]
+  },
+  "methyl chavicol (estragole)": {
+    "status": "not_found",
+    "properties": []
+  },
+  "thymol methyl ether": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 14104,
+        "MolecularFormula": "C11H16O",
+        "SMILES": "CC1=CC(=C(C=C1)C(C)C)OC"
+      }
+    ]
+  },
+  "cinnamyl alcohol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5315892,
+        "MolecularFormula": "C9H10O",
+        "SMILES": "C1=CC=C(C=C1)/C=C/CO"
+      }
+    ]
+  },
+  "beta-caryophyllene oxide": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 1742210,
+        "MolecularFormula": "C15H24O",
+        "SMILES": "C[C@@]12CC[C@@H]3[C@H](CC3(C)C)C(=C)CC[C@H]1O2"
+      }
+    ]
+  },
+  "eugenol acetate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 7136,
+        "MolecularFormula": "C12H14O3",
+        "SMILES": "CC(=O)OC1=C(C=C(C=C1)CC=C)OC"
+      }
+    ]
+  },
+  "isoeugenol": {
+    "status": "api_error",
+    "properties": []
+  },
+  "piperitone": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 6987,
+        "MolecularFormula": "C10H16O",
+        "SMILES": "CC1=CC(=O)C(CC1)C(C)C"
+      }
+    ]
+  },
+  "carvone": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 7439,
+        "MolecularFormula": "C10H14O",
+        "SMILES": "CC1=CCC(CC1=O)C(=C)C"
+      }
+    ]
+  },
+  "limonene": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 22311,
+        "MolecularFormula": "C10H16",
+        "SMILES": "CC1=CCC(CC1)C(=C)C"
+      }
+    ]
+  },
+  "trans-anethole": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 637563,
+        "MolecularFormula": "C10H12O",
+        "SMILES": "C/C=C/C1=CC=C(C=C1)OC"
+      }
+    ]
+  },
+  "sodium dodecyl sulfate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 3423265,
+        "MolecularFormula": "C12H25NaO4S",
+        "SMILES": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium lauryl ether sulfate (monomer)": {
+    "status": "api_error",
+    "properties": []
+  },
+  "sodium cocoyl isethionate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium lauroyl sarcosinate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23668817,
+        "MolecularFormula": "C15H28NNaO3",
+        "SMILES": "CCCCCCCCCCCC(=O)N(C)CC(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium lauryl sulfoacetate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23668827,
+        "MolecularFormula": "C14H27NaO5S",
+        "SMILES": "CCCCCCCCCCCCOC(=O)CS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium myreth sulfate (monomer)": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium olefin sulfonate (c14-16)": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium lauroyl glutamate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23668603,
+        "MolecularFormula": "C17H30NNaO5",
+        "SMILES": "CCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium cocoyl glutamate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23676143,
+        "MolecularFormula": "C5H8NNaO4",
+        "SMILES": "C(CC(=O)[O-])[C@@H](C(=O)O)N.[Na+]"
+      }
+    ]
+  },
+  "sodium lauroyl methyl isethionate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium cocoyl methyl isethionate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium lauryl sulfosuccinate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium cocoyl sarcosinate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23667259,
+        "MolecularFormula": "C3H6NNaO2",
+        "SMILES": "CNCC(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium lauroyl lactylate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23674328,
+        "MolecularFormula": "C18H31NaO6",
+        "SMILES": "CCCCCCCCCCCC(=O)OC(C)C(=O)OC(C)C(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium lauroyl methyl taurate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23700085,
+        "MolecularFormula": "C15H30NNaO4S",
+        "SMILES": "CCCCCCCCCCCC(=O)N(C)CCS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium cocoyl methyl taurate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium lauroyl sarcosinate methyl ester": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium lauroyl glutamate methyl ester": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium lauroyl isethionate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23668826,
+        "MolecularFormula": "C14H27NaO5S",
+        "SMILES": "CCCCCCCCCCCC(=O)OCCS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "sodium lauroyl sulfosuccinate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "penicillin x": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 120720,
+        "MolecularFormula": "C16H18N2O5S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=C(C=C3)O)C(=O)O)C"
+      }
+    ]
+  },
+  "penicillin dihydro f": {
+    "status": "not_found",
+    "properties": []
+  },
+  "nafcillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8982,
+        "MolecularFormula": "C21H22N2O5S",
+        "SMILES": "CCOC1=C(C2=CC=CC=C2C=C1)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O"
+      }
+    ]
+  },
+  "epicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 71392,
+        "MolecularFormula": "C16H21N3O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CCC=CC3)N)C(=O)O)C"
+      }
+    ]
+  },
+  "cyclacillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 19003,
+        "MolecularFormula": "C15H23N3O4S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C3(CCCCC3)N)C(=O)O)C"
+      }
+    ]
+  },
+  "temocillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 171758,
+        "MolecularFormula": "C16H18N2O7S2",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@](C2=O)(NC(=O)C(C3=CSC=C3)C(=O)O)OC)C(=O)O)C"
+      }
+    ]
+  },
+  "adicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 71724,
+        "MolecularFormula": "C14H21N3O6S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CCC[C@H](C(=O)O)N)C(=O)O)C"
+      }
+    ]
+  },
+  "pivampicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 33478,
+        "MolecularFormula": "C22H29N3O6S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)OCOC(=O)C(C)(C)C)C"
+      }
+    ]
+  },
+  "talampicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 71447,
+        "MolecularFormula": "C24H23N3O6S",
+        "SMILES": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)OC4C5=CC=CC=C5C(=O)O4)C"
+      }
+    ]
+  },
+  "bacampicillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 441397,
+        "MolecularFormula": "C21H27N3O7S",
+        "SMILES": "CCOC(=O)OC(C)OC(=O)[C@H]1C(S[C@H]2N1C(=O)[C@H]2NC(=O)[C@@H](C3=CC=CC=C3)N)(C)C"
+      }
+    ]
+  },
+  "vanillin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 1183,
+        "MolecularFormula": "C8H8O3",
+        "SMILES": "COC1=C(C=CC(=C1)C=O)O"
+      }
+    ]
+  },
+  "cineole": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 2758,
+        "MolecularFormula": "C10H18O",
+        "SMILES": "CC1(C2CCC(O1)(CC2)C)C"
+      }
+    ]
+  },
+  "cuminaldehyde": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 326,
+        "MolecularFormula": "C10H12O",
+        "SMILES": "CC(C)C1=CC=C(C=C1)C=O"
+      }
+    ]
+  },
+  "pulegone": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 442495,
+        "MolecularFormula": "C10H16O",
+        "SMILES": "C[C@@H]1CCC(=C(C)C)C(=O)C1"
+      }
+    ]
+  },
+  "estragole": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8815,
+        "MolecularFormula": "C10H12O",
+        "SMILES": "COC1=CC=C(C=C1)CC=C"
+      }
+    ]
+  },
+  "geraniol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 637566,
+        "MolecularFormula": "C10H18O",
+        "SMILES": "CC(=CCC/C(=C/CO)/C)C"
+      }
+    ]
+  },
+  "citral": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 638011,
+        "MolecularFormula": "C10H16O",
+        "SMILES": "CC(=CCC/C(=C/C=O)/C)C"
+      }
+    ]
+  },
+  "benzyl isothiocyanate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 2346,
+        "MolecularFormula": "C8H7NS",
+        "SMILES": "C1=CC=C(C=C1)CN=C=S"
+      }
+    ]
+  },
+  "apiole": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 10659,
+        "MolecularFormula": "C12H14O4",
+        "SMILES": "COC1=C2C(=C(C(=C1)CC=C)OC)OCO2"
+      }
+    ]
+  },
+  "phenylacetaldehyde": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 998,
+        "MolecularFormula": "C8H8O",
+        "SMILES": "C1=CC=C(C=C1)CC=O"
+      }
+    ]
+  },
+  "fenchone": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 14525,
+        "MolecularFormula": "C10H16O",
+        "SMILES": "CC1(C2CCC(C2)(C1=O)C)C"
+      }
+    ]
+  },
+  "borneol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 64685,
+        "MolecularFormula": "C10H18O",
+        "SMILES": "CC1(C2CCC1(C(C2)O)C)C"
+      }
+    ]
+  },
+  "methyl salicylate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 4133,
+        "MolecularFormula": "C8H8O3",
+        "SMILES": "COC(=O)C1=CC=CC=C1O"
+      }
+    ]
+  },
+  "cetyltrimethylammonium bromide": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5974,
+        "MolecularFormula": "C19H42BrN",
+        "SMILES": "CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-]"
+      }
+    ]
+  },
+  "sodium lauryl ether sulfate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "dodecyl dimethylamine oxide": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium decyl sulfate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23665771,
+        "MolecularFormula": "C10H21NaO4S",
+        "SMILES": "CCCCCCCCCCOS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "tetradecyltrimethylammonium bromide": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 14250,
+        "MolecularFormula": "C17H38BrN",
+        "SMILES": "CCCCCCCCCCCCCC[N+](C)(C)C.[Br-]"
+      }
+    ]
+  },
+  "sodium octyl sulfate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 2735107,
+        "MolecularFormula": "C8H17NaO4S",
+        "SMILES": "CCCCCCCCOS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "lauroyl sarcosine": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 7348,
+        "MolecularFormula": "C15H29NO3",
+        "SMILES": "CCCCCCCCCCCC(=O)N(C)CC(=O)O"
+      }
+    ]
+  },
+  "sodium myristyl sulfate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23665770,
+        "MolecularFormula": "C14H29NaO4S",
+        "SMILES": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "cocamidopropyl betaine": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium hexadecyl sulfate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23695542,
+        "MolecularFormula": "C16H33NaO4S",
+        "SMILES": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "dodecylbenzene sulfonic acid": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium dioctyl sulfosuccinate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 517065,
+        "MolecularFormula": "C20H37NaO7S",
+        "SMILES": "CCCCCCCCOC(=O)CC(C(=O)OCCCCCCCC)S(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "lauryl dimethylamine": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8168,
+        "MolecularFormula": "C14H31N",
+        "SMILES": "CCCCCCCCCCCCN(C)C"
+      }
+    ]
+  },
+  "sodium octanoate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23664772,
+        "MolecularFormula": "C8H15NaO2",
+        "SMILES": "CCCCCCCC(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "dodecyltrimethylammonium chloride": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8152,
+        "MolecularFormula": "C15H34ClN",
+        "SMILES": "CCCCCCCCCCCC[N+](C)(C)C.[Cl-]"
+      }
+    ]
+  },
+  "sodium decanoate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 4457968,
+        "MolecularFormula": "C10H19NaO2",
+        "SMILES": "CCCCCCCCCC(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "lauroyl ethanolamide": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium laurate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 2735067,
+        "MolecularFormula": "C12H23NaO2",
+        "SMILES": "CCCCCCCCCCCC(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "octyl dimethylamine oxide": {
+    "status": "not_found",
+    "properties": []
+  },
+  "sodium tetradecyl sulfate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23665772,
+        "MolecularFormula": "C14H29NaO4S",
+        "SMILES": "CCCCC(CC)CCC(CC(C)C)OS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "decyltrimethylammonium bromide": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 16388,
+        "MolecularFormula": "C13H30BrN",
+        "SMILES": "CCCCCCCCCC[N+](C)(C)C.[Br-]"
+      }
+    ]
+  },
+  "sodium dodecylbenzenesulfonate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23662403,
+        "MolecularFormula": "C18H29NaO3S",
+        "SMILES": "CCCCCCCCCCCCC1=CC=CC=C1S(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "lauroyl diethanolamide": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8430,
+        "MolecularFormula": "C16H33NO3",
+        "SMILES": "CCCCCCCCCCCC(=O)N(CCO)CCO"
+      }
+    ]
+  },
+  "sodium octyl sulfonate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23669624,
+        "MolecularFormula": "C8H17NaO3S",
+        "SMILES": "CCCCCCCCS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "hexadecyltrimethylammonium chloride": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8154,
+        "MolecularFormula": "C19H42ClN",
+        "SMILES": "CCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-]"
+      }
+    ]
+  },
+  "sodium decanesulfonate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 2724181,
+        "MolecularFormula": "C10H21NaO3S",
+        "SMILES": "CCCCCCCCCCS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "lauroyl isopropanolamide": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 9903249,
+        "MolecularFormula": "C15H31NO2",
+        "SMILES": "CCCCCCCCCCCC(=O)NCC(C)O"
+      }
+    ]
+  },
+  "sodium dodecanesulfonate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 23665726,
+        "MolecularFormula": "C12H25NaO3S",
+        "SMILES": "CCCCCCCCCCCCS(=O)(=O)[O-].[Na+]"
+      }
+    ]
+  },
+  "octadecyltrimethylammonium chloride": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8155,
+        "MolecularFormula": "C21H46ClN",
+        "SMILES": "CCCCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-]"
+      }
+    ]
+  },
+  "thujone": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 261491,
+        "MolecularFormula": "C10H16O",
+        "SMILES": "C[C@@H]1[C@H]2C[C@]2(CC1=O)C(C)C"
+      }
+    ]
+  },
+  "isothiocyanate": {
+    "status": "not_found",
+    "properties": []
+  },
+  "cinnamic acid": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 444539,
+        "MolecularFormula": "C9H8O2",
+        "SMILES": "C1=CC=C(C=C1)/C=C/C(=O)O"
+      }
+    ]
+  },
+  "menthone": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 26447,
+        "MolecularFormula": "C10H18O",
+        "SMILES": "C[C@@H]1CC[C@H](C(=O)C1)C(C)C"
+      }
+    ]
+  },
+  "methyl eugenol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 7127,
+        "MolecularFormula": "C11H14O2",
+        "SMILES": "COC1=C(C=C(C=C1)CC=C)OC"
+      }
+    ]
+  },
+  "methyleugenol": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 7127,
+        "MolecularFormula": "C11H14O2",
+        "SMILES": "COC1=C(C=C(C=C1)CC=C)OC"
+      }
+    ]
+  },
+  "bornyl acetate": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 93009,
+        "MolecularFormula": "C12H20O2",
+        "SMILES": "CC(=O)O[C@@H]1C[C@@H]2CC[C@]1(C2(C)C)C"
+      },
+      {
+        "CID": 6448,
+        "MolecularFormula": "C12H20O2",
+        "SMILES": "CC(=O)OC1CC2CCC1(C2(C)C)C"
+      },
+      {
+        "CID": 6950274,
+        "MolecularFormula": "C12H20O2",
+        "SMILES": "CC(=O)O[C@H]1C[C@H]2CC[C@@]1(C2(C)C)C"
+      },
+      {
+        "CID": 442460,
+        "MolecularFormula": "C12H20O2",
+        "SMILES": "CC(=O)O[C@@H]1CC2CCC1(C2(C)C)C"
+      },
+      {
+        "CID": 443131,
+        "MolecularFormula": "C12H20O2",
+        "SMILES": "CC(=O)O[C@H]1CC2CCC1(C2(C)C)C"
+      },
+      {
+        "CID": 12097317,
+        "MolecularFormula": "C12H20O2",
+        "SMILES": "CC(=O)OC1CC2CC[C@]1(C2(C)C)C"
+      },
+      {
+        "CID": 44630108,
+        "MolecularFormula": "C12H20O2",
+        "SMILES": "CC(=O)O[C@H]1C[C@H]2CCC1(C2(C)C)C"
+      }
+    ]
+  },
+  "cumin aldehyde": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 326,
+        "MolecularFormula": "C10H12O",
+        "SMILES": "CC(C)C1=CC=C(C=C1)C=O"
+      }
+    ]
+  },
+  "beta-caryophyllene": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5281515,
+        "MolecularFormula": "C15H24",
+        "SMILES": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C"
+      }
+    ]
+  },
+  "quercetin": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 5280343,
+        "MolecularFormula": "C15H10O7",
+        "SMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O"
+      }
+    ]
+  },
+  "saffron crocin": {
+    "status": "not_found",
+    "properties": []
+  },
+  "eugenol methyl ether": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 7127,
+        "MolecularFormula": "C11H14O2",
+        "SMILES": "COC1=C(C=C(C=C1)CC=C)OC"
+      }
+    ]
+  },
+  "piperonal": {
+    "status": "ok",
+    "properties": [
+      {
+        "CID": 8438,
+        "MolecularFormula": "C8H6O3",
+        "SMILES": "C1OC2=C(O1)C=C(C=C2)C=O"
+      }
+    ]
+  }
+}

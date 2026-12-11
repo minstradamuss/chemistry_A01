@@ -1,0 +1,35 @@
+{
+  "id": "guided_OpenAI_penicillins",
+  "provider": "OpenAI",
+  "model": "openai/gpt-4.1-mini",
+  "topic": "penicillins",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "guided",
+  "prompt": "Use this verified reference for Penicillin G ONLY as a structural example:\nSMILES: CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C\nFormula: C16H18N2O4S\nProduce Penicillin V and Ampicillin (two different real molecules), not Penicillin G.\nPreserve the penam nucleus and stereochemistry; modify only the appropriate acyl side chain.\nCheck the molecular formula against every atom of your SMILES.\nReturn one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}.",
+  "date_utc": "2026-12-08T14:17:54.621662+00:00",
+  "response_model": "openai/gpt-4.1-mini",
+  "raw": "{\n  \"molecules\": [\n    {\n      \"name\": \"Penicillin V\",\n      \"smiles\": \"CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC1=CC=C(O)C=C1)C(=O)O)C\",\n      \"formula\": \"C16H18N2O5S\"\n    },\n    {\n      \"name\": \"Ampicillin\",\n      \"smiles\": \"CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC(N)C)C(=O)O)C\",\n      \"formula\": \"C16H19N3O4S\"\n    }\n  ]\n}",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 159,
+    "total_tokens": 330,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "cost_rub": 0.087159,
+    "cost": 0.087159
+  }
+}

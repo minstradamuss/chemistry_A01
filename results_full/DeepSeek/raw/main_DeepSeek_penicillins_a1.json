@@ -1,0 +1,37 @@
+{
+  "id": "main_DeepSeek_penicillins_a1",
+  "provider": "DeepSeek",
+  "model": "deepseek/deepseek-v3.2",
+  "topic": "penicillins",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "main",
+  "prompt": "Create a dataset of exactly 30 real, distinct molecules for this topic:\nPenicillin antibiotics with a penam nucleus, including documented historical and research penicillins. Exclude other beta-lactam families, inhibitors, salts and invented names.\nFor each molecule give its common English name, chemically correct isomeric SMILES, and molecular formula.\nPay special attention to ring closures, valence, stereochemistry and the correspondence between name and structure.\nUse compact SMILES, at most 200 characters per molecule. Do not write repeated polymer units or hypothetical derivatives.\nDo not count synonyms or salts of the same molecule as distinct examples. Do not invent compounds to fill the list.\nReturn only one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}\n",
+  "date_utc": "2026-12-08T14:00:47.000418+00:00",
+  "response_model": "deepseek/deepseek-v3.2",
+  "raw": "```json\n{\n    \"molecules\": [\n        {\n            \"name\": \"Penicillin G\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C\",\n            \"formula\": \"C16H18N2O4S\"\n        },\n        {\n            \"name\": \"Penicillin V\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3OC)C(=O)O)C\",\n            \"formula\": \"C16H18N2O5S\"\n        },\n        {\n            \"name\": \"Penicillin F\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CC=CC)C(=O)O)C\",\n            \"formula\": \"C14H20N2O4S\"\n        },\n        {\n            \"name\": \"Penicillin K\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CCCCCC)C(=O)O)C\",\n            \"formula\": \"C16H26N2O4S\"\n        },\n        {\n            \"name\": \"Penicillin X\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=C(C=C3)O)C(=O)O)C\",\n            \"formula\": \"C16H18N2O5S\"\n        },\n        {\n            \"name\": \"Penicillin N\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CC(CC(=O)O)N)C(=O)O)C\",\n            \"formula\": \"C14H21N3O6S\"\n        },\n        {\n            \"name\": \"Penicillin O\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CCSC)C(=O)O)C\",\n            \"formula\": \"C13H20N2O4S2\"\n        },\n        {\n            \"name\": \"Penicillin dihydro F\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)CCC)C(=O)O)C\",\n            \"formula\": \"C14H22N2O4S\"\n        },\n        {\n            \"name\": \"Ampicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C\",\n            \"formula\": \"C16H19N3O4S\"\n        },\n        {\n            \"name\": \"Amoxicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C\",\n            \"formula\": \"C16H19N3O5S\"\n        },\n        {\n            \"name\": \"Methicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C3=CC=C(C=C3)OC)C(=O)O)C\",\n            \"formula\": \"C17H20N2O5S\"\n        },\n        {\n            \"name\": \"Nafcillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC4=CC=CC=C4C=C3)C)C(=O)O)C\",\n            \"formula\": \"C21H22N2O5S\"\n        },\n        {\n            \"name\": \"Oxacillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=CC=CC=C4OC3=O)C(=O)O)C\",\n            \"formula\": \"C19H19N3O5S\"\n        },\n        {\n            \"name\": \"Cloxacillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=CC=C(Cl)C=C4OC3=O)C(=O)O)C\",\n            \"formula\": \"C19H18ClN3O5S\"\n        },\n        {\n            \"name\": \"Dicloxacillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=C(C=C(C=C4Cl)Cl)OC3=O)C(=O)O)C\",\n            \"formula\": \"C19H17Cl2N3O5S\"\n        },\n        {\n            \"name\": \"Flucloxacillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=CC=C(F)C=C4OC3=O)C(=O)O)C\",\n            \"formula\": \"C19H17ClFN3O5S\"\n        },\n        {\n            \"name\": \"Phenethicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC3=CC=CC=C3)C)C(=O)O)C\",\n            \"formula\": \"C17H20N2O4S\"\n        },\n        {\n            \"name\": \"Propicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC#C)C)C(=O)O)C\",\n            \"formula\": \"C15H20N2O4S\"\n        },\n        {\n            \"name\": \"Epicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC3=CC=CC=C3)NC(=O)C)C(=O)O)C\",\n            \"formula\": \"C18H23N3O5S\"\n        },\n        {\n            \"name\": \"Cyclacillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C3CCCCC3)C(=O)O)C\",\n            \"formula\": \"C15H23N3O4S\"\n        },\n        {\n            \"name\": \"Hetacillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)C(C)(C)C)C(=O)O)C\",\n            \"formula\": \"C19H23N3O4S\"\n        },\n        {\n            \"name\": \"Temocillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)OC)C\",\n            \"formula\": \"C16H19N3O6S\"\n        },\n        {\n            \"name\": \"Carbenicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)O)C(=O)O)C\",\n            \"formula\": \"C17H18N2O6S\"\n        },\n        {\n            \"name\": \"Carindacillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC4=CC=CC=C4C=C3)C(=O)O)C(=O)O)C\",\n            \"formula\": \"C26H24N2O6S\"\n        },\n        {\n            \"name\": \"Sulbenicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(CS(=O)(=O)O)C3=CC=CC=C3)C(=O)O)C\",\n            \"formula\": \"C16H18N2O7S2\"\n        },\n        {\n            \"name\": \"Adicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC(C)C)C)C(=O)O)C\",\n            \"formula\": \"C15H24N2O4S\"\n        },\n        {\n            \"name\": \"Azidocillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N=[N+]=[N-])C(=O)O)C\",\n            \"formula\": \"C16H17N5O4S\"\n        },\n        {\n            \"name\": \"Pivampicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)C(C)(C)C)C(=O)O)C\",\n            \"formula\": \"C22H29N3O5S\"\n        },\n        {\n            \"name\": \"Talampicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)C4C5=CC=CC=C5OC4=O)C(=O)O)C\",\n            \"formula\": \"C24H23N3O6S\"\n        },\n        {\n            \"name\": \"Bacampicillin\",\n            \"smiles\": \"CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)OCC(OC)C)C(=O)O)C\",\n            \"formula\": \"C21H27N3O7S\"\n        }\n    ]\n}\n```",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 2136,
+    "prompt_tokens": 188,
+    "total_tokens": 2324,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null,
+      "video_tokens": 0
+    },
+    "cost_rub": 0.1215957895,
+    "cost": 0.1215957895
+  }
+}

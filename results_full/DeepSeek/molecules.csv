@@ -1,0 +1,91 @@
+﻿experiment,provider,topic,temperature,repeat,number,name,smiles,formula,valid,canonical_smiles,rdkit_formula,formula_ok,penam_ok,pubchem_status,suspect
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,1,Penicillin G,CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C,C16H18N2O4S,True,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,C16H18N2O4S,True,True,stereo_difference,False
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,2,Penicillin V,CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3OC)C(=O)O)C,C16H18N2O5S,True,COc1ccccc1CC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C17H20N2O5S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,3,Penicillin F,CC1(C(N2C(S1)C(C2=O)NC(=O)CC=CC)C(=O)O)C,C14H20N2O4S,True,CC=CCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C13H18N2O4S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,4,Penicillin K,CC1(C(N2C(S1)C(C2=O)NC(=O)CCCCCC)C(=O)O)C,C16H26N2O4S,True,CCCCCCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C15H24N2O4S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,5,Penicillin X,CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=C(C=C3)O)C(=O)O)C,C16H18N2O5S,True,CC1(C)SC2C(NC(=O)Cc3ccc(O)cc3)C(=O)N2C1C(=O)O,C16H18N2O5S,True,True,stereo_difference,False
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,6,Penicillin N,CC1(C(N2C(S1)C(C2=O)NC(=O)CC(CC(=O)O)N)C(=O)O)C,C14H21N3O6S,True,CC1(C)SC2C(NC(=O)CC(N)CC(=O)O)C(=O)N2C1C(=O)O,C13H19N3O6S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,7,Penicillin O,CC1(C(N2C(S1)C(C2=O)NC(=O)CCSC)C(=O)O)C,C13H20N2O4S2,True,CSCCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C12H18N2O4S2,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,8,Penicillin dihydro F,CC1(C(N2C(S1)C(C2=O)NC(=O)CCC)C(=O)O)C,C14H22N2O4S,True,CCCC(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C12H18N2O4S,False,True,not_found,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,9,Ampicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C,C16H19N3O4S,True,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,C16H19N3O4S,True,True,stereo_difference,False
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,10,Amoxicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C,C16H19N3O5S,True,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,C16H19N3O5S,True,True,stereo_difference,False
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,11,Methicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C3=CC=C(C=C3)OC)C(=O)O)C,C17H20N2O5S,True,COc1ccc(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)cc1,C16H18N2O5S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,12,Nafcillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC4=CC=CC=C4C=C3)C)C(=O)O)C,C21H22N2O5S,True,CC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccc2ccccc2c1,C21H22N2O4S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,13,Oxacillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=CC=CC=C4OC3=O)C(=O)O)C,C19H19N3O5S,True,CC1(C)SC2C(NC(=O)C3C(=O)Oc4ccccc43)C(=O)N2C1C(=O)O,C17H16N2O6S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,14,Cloxacillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=CC=C(Cl)C=C4OC3=O)C(=O)O)C,C19H18ClN3O5S,True,CC1(C)SC2C(NC(=O)C3C(=O)Oc4cc(Cl)ccc43)C(=O)N2C1C(=O)O,C17H15ClN2O6S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,15,Dicloxacillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=C(C=C(C=C4Cl)Cl)OC3=O)C(=O)O)C,C19H17Cl2N3O5S,True,CC1(C)SC2C(NC(=O)C3C(=O)Oc4cc(Cl)cc(Cl)c43)C(=O)N2C1C(=O)O,C17H14Cl2N2O6S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,16,Flucloxacillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C3C4=CC=C(F)C=C4OC3=O)C(=O)O)C,C19H17ClFN3O5S,True,CC1(C)SC2C(NC(=O)C3C(=O)Oc4cc(F)ccc43)C(=O)N2C1C(=O)O,C17H15FN2O6S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,17,Phenethicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC3=CC=CC=C3)C)C(=O)O)C,C17H20N2O4S,True,CC(Cc1ccccc1)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C18H22N2O4S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,18,Propicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC#C)C)C(=O)O)C,C15H20N2O4S,True,C#CCC(C)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C14H18N2O4S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,19,Epicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC3=CC=CC=C3)NC(=O)C)C(=O)O)C,C18H23N3O5S,True,CC(=O)NC(Cc1ccccc1)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C19H23N3O5S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,20,Cyclacillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C3CCCCC3)C(=O)O)C,C15H23N3O4S,True,CC1(C)SC2C(NC(=O)C3CCCCC3)C(=O)N2C1C(=O)O,C15H22N2O4S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,21,Hetacillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)C(C)(C)C)C(=O)O)C,C19H23N3O4S,True,CC(C)(C)C(=O)NC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccccc1,C21H27N3O5S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,22,Temocillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)OC)C,C16H19N3O6S,True,COC(=O)C1N2C(=O)C(NC(=O)C(N)c3ccc(O)cc3)C2SC1(C)C,C17H21N3O5S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,23,Carbenicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)O)C(=O)O)C,C17H18N2O6S,True,CC1(C)SC2C(NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2C1C(=O)O,C17H18N2O6S,True,True,api_error,False
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,24,Carindacillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC4=CC=CC=C4C=C3)C(=O)O)C(=O)O)C,C26H24N2O6S,True,CC1(C)SC2C(NC(=O)C(C(=O)O)c3ccc4ccccc4c3)C(=O)N2C1C(=O)O,C21H20N2O6S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,25,Sulbenicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(CS(=O)(=O)O)C3=CC=CC=C3)C(=O)O)C,C16H18N2O7S2,True,CC1(C)SC2C(NC(=O)C(CS(=O)(=O)O)c3ccccc3)C(=O)N2C1C(=O)O,C17H20N2O7S2,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,26,Adicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(CC(C)C)C)C(=O)O)C,C15H24N2O4S,True,CC(C)CC(C)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,C15H24N2O4S,True,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,27,Azidocillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N=[N+]=[N-])C(=O)O)C,C16H17N5O4S,True,CC1(C)SC2C(NC(=O)C(N=[N+]=[N-])c3ccccc3)C(=O)N2C1C(=O)O,C16H17N5O4S,True,True,stereo_difference,False
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,28,Pivampicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)C(C)(C)C)C(=O)O)C,C22H29N3O5S,True,CC(C)(C)C(=O)NC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccccc1,C21H27N3O5S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,29,Talampicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)C4C5=CC=CC=C5OC4=O)C(=O)O)C,C24H23N3O6S,True,CC1(C)SC2C(NC(=O)C(NC(=O)C3C(=O)Oc4ccccc43)c3ccccc3)C(=O)N2C1C(=O)O,C25H23N3O7S,False,True,structure_mismatch,True
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,30,Bacampicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)NC(=O)OCC(OC)C)C(=O)O)C,C21H27N3O7S,True,COC(C)COC(=O)NC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1ccccc1,C21H27N3O7S,True,True,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,1,Capsaicin,CC(C)C1=CC=C(C=C1)OC(=O)CCCCCCCC/C=C/C(NC)C,C18H27NO3,True,CNC(C)/C=C/CCCCCCCCC(=O)Oc1ccc(C(C)C)cc1,C23H37NO2,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,2,Piperine,O=C(N1CCCCC1)C=CC=CC=CC2=CC3=C(C=C2)OCO3,C17H19NO3,True,O=C(C=CC=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,C19H21NO3,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,3,Cinnamaldehyde,C1=CC=C(C=C1)C=CC=O,C9H8O,True,O=CC=Cc1ccccc1,C9H8O,True,,stereo_difference,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,4,Eugenol,COC1=C(C=CC(=C1)CC=C)O,C10H12O2,True,C=CCc1ccc(O)c(OC)c1,C10H12O2,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,5,Anethole,CC=1C=CC(=CC1OC)C=C,C10H12O,True,C=Cc1ccc(C)c(OC)c1,C10H12O,True,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,6,Carvone,CC1=CCC(CC1=O)C(=C)C,C10H14O,True,C=C(C)C1CC=C(C)C(=O)C1,C10H14O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,7,Limonene,CC1=CCC(CC1)C(=C)C,C10H16,True,C=C(C)C1CC=C(C)CC1,C10H16,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,8,Menthol,CC1CCC(C(C1)O)C(C)C,C10H20O,True,CC1CCC(C(C)C)C(O)C1,C10H20O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,9,Thymol,CC1=CC(=C(C=C1)C(C)C)O,C10H14O,True,Cc1ccc(C(C)C)c(O)c1,C10H14O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,10,Vanillin,COC1=C(C=CC(=C1)C=O)O,C8H8O3,True,COc1cc(C=O)ccc1O,C8H8O3,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,11,Allyl isothiocyanate,C=CCN=C=S,C4H5NS,True,C=CCN=C=S,C4H5NS,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,12,Safrole,C=CC1=CC2=C(C=C1)OCO2,C10H10O2,True,C=Cc1ccc2c(c1)OCO2,C9H8O2,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,13,Zingerone,COC1=CC(=CC(=C1)CC(=O)C)O,C11H14O3,True,COc1cc(O)cc(CC(C)=O)c1,C10H12O3,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,14,Cineole,CC12CCC(CC1)(C(O2)C)C,C10H18O,True,CC1OC2(C)CCC1(C)CC2,C10H18O,True,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,15,Cuminaldehyde,CC(C)C1=CC=C(C=C1)C=O,C10H12O,True,CC(C)c1ccc(C=O)cc1,C10H12O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,16,Pulegone,CC1CCC(=C(C)C)C(=O)C1,C10H16O,True,CC(C)=C1CCC(C)CC1=O,C10H16O,True,,stereo_difference,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,17,Estragole,COC1=CC=C(C=C1)CC=C,C10H12O,True,C=CCc1ccc(OC)cc1,C10H12O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,18,Linalool,CC(=C)CCC(C)(C=C)O,C10H18O,True,C=CC(C)(O)CCC(=C)C,C9H16O,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,19,Geraniol,CC(=C)CCC(=CCO)C,C10H18O,True,C=C(C)CCC(C)=CCO,C9H16O,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,20,Citral,CC(=C)CCC(=CC=O)C,C10H16O,True,C=C(C)CCC(C)=CC=O,C9H14O,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,21,Benzyl isothiocyanate,C1=CC=C(C=C1)CN=C=S,C8H7NS,True,S=C=NCc1ccccc1,C8H7NS,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,22,Myristicin,COC1=CC(=CC(=C1CC=C)OCC)O,C11H12O3,True,C=CCc1c(OC)cc(O)cc1OCC,C12H16O3,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,23,Apiole,COC1=CC(=CC(=C1OCC)CC=C)O,C12H14O4,True,C=CCc1cc(O)cc(OC)c1OCC,C12H16O3,False,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,24,Phenylacetaldehyde,C1=CC=C(C=C1)CC=O,C8H8O,True,O=CCc1ccccc1,C8H8O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,25,Fenchone,CC1(C2CCC1(C(=O)C2)C)C,C10H16O,True,CC12CCC(CC1=O)C2(C)C,C10H16O,True,,structure_mismatch,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,26,Camphor,CC1(C2CCC1(C(=O)C2)C)C,C10H16O,True,CC12CCC(CC1=O)C2(C)C,C10H16O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,27,Borneol,CC1(C2CCC1(C(C2)O)C)C,C10H18O,True,CC1(C)C2CCC1(C)C(O)C2,C10H18O,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,28,Isoeugenol,COC1=C(C=CC(=C1)C=CCO)O,C10H12O2,True,COc1cc(C=CCO)ccc1O,C10H12O3,False,,api_error,True
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,29,Methyl salicylate,COC(=O)C1=CC=CC=C1O,C8H8O3,True,COC(=O)c1ccccc1O,C8H8O3,True,,match,False
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,30,Caryophyllene,CC1=CCCC(=C)C2CC(C2CC1)(C)C,C15H24,True,C=C1CCC=C(C)CCC2C1CC2(C)C,C15H24,True,,stereo_difference,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,1,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,True,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,2,Cetyltrimethylammonium bromide,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-],C19H42BrN,True,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-],C19H42BrN,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,3,Sodium lauryl ether sulfate,CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,True,CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],C14H29NaO5S,True,,not_found,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,4,Dodecyl dimethylamine oxide,CCCCCCCCCCCC[N+](C)(C)[O-],C14H31NO,True,CCCCCCCCCCCC[N+](C)(C)[O-],C14H31NO,True,,not_found,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,5,Sodium decyl sulfate,CCCCCCCCCCOS(=O)(=O)[O-].[Na+],C10H21NaO4S,True,CCCCCCCCCCOS(=O)(=O)[O-].[Na+],C10H21NaO4S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,6,Tetradecyltrimethylammonium bromide,CCCCCCCCCCCCCC[N+](C)(C)C.[Br-],C17H38BrN,True,CCCCCCCCCCCCCC[N+](C)(C)C.[Br-],C17H38BrN,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,7,Sodium octyl sulfate,CCCCCCCCOS(=O)(=O)[O-].[Na+],C8H17NaO4S,True,CCCCCCCCOS(=O)(=O)[O-].[Na+],C8H17NaO4S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,8,Lauroyl sarcosine,CCCCCCCCCCCC(=O)N(C)CC(=O)O,C15H29NO3,True,CCCCCCCCCCCC(=O)N(C)CC(=O)O,C15H29NO3,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,9,Sodium myristyl sulfate,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO4S,True,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO4S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,10,Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,True,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,True,,not_found,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,11,Sodium hexadecyl sulfate,CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C16H33NaO4S,True,CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C16H33NaO4S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,12,Dodecylbenzene sulfonic acid,CCCCCCCCCCCCC1=CC=CC=C1S(=O)(=O)O,C18H30O3S,True,CCCCCCCCCCCCc1ccccc1S(=O)(=O)O,C18H30O3S,True,,not_found,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,13,Sodium dioctyl sulfosuccinate,CCCCCCCCCOC(=O)CC(CC(=O)OCCCCCCCC)S(=O)(=O)[O-].[Na+],C20H37NaO7S,True,CCCCCCCCCOC(=O)CC(CC(=O)OCCCCCCCC)S(=O)(=O)[O-].[Na+],C22H41NaO7S,False,,structure_mismatch,True
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,14,Lauryl dimethylamine,CCCCCCCCCCCCN(C)C,C14H31N,True,CCCCCCCCCCCCN(C)C,C14H31N,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,15,Sodium octanoate,CCCCCCCC(=O)[O-].[Na+],C8H15NaO2,True,CCCCCCCC(=O)[O-].[Na+],C8H15NaO2,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,16,Dodecyltrimethylammonium chloride,CCCCCCCCCCCC[N+](C)(C)C.[Cl-],C15H34ClN,True,CCCCCCCCCCCC[N+](C)(C)C.[Cl-],C15H34ClN,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,17,Sodium decanoate,CCCCCCCCCC(=O)[O-].[Na+],C10H19NaO2,True,CCCCCCCCCC(=O)[O-].[Na+],C10H19NaO2,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,18,Lauroyl ethanolamide,CCCCCCCCCCCC(=O)NCCO,C14H29NO2,True,CCCCCCCCCCCC(=O)NCCO,C14H29NO2,True,,not_found,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,19,Sodium laurate,CCCCCCCCCCCC(=O)[O-].[Na+],C12H23NaO2,True,CCCCCCCCCCCC(=O)[O-].[Na+],C12H23NaO2,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,20,Octyl dimethylamine oxide,CCCCCCCC[N+](C)(C)[O-],C10H23NO,True,CCCCCCCC[N+](C)(C)[O-],C10H23NO,True,,not_found,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,21,Sodium tetradecyl sulfate,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO4S,True,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO4S,True,,structure_mismatch,True
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,22,Decyltrimethylammonium bromide,CCCCCCCCCC[N+](C)(C)C.[Br-],C13H30BrN,True,CCCCCCCCCC[N+](C)(C)C.[Br-],C13H30BrN,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,23,Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCC1=CC=CC=C1S(=O)(=O)[O-].[Na+],C18H29NaO3S,True,CCCCCCCCCCCCc1ccccc1S(=O)(=O)[O-].[Na+],C18H29NaO3S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,24,Lauroyl diethanolamide,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,True,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,25,Sodium octyl sulfonate,CCCCCCCCS(=O)(=O)[O-].[Na+],C8H17NaO3S,True,CCCCCCCCS(=O)(=O)[O-].[Na+],C8H17NaO3S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,26,Hexadecyltrimethylammonium chloride,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-],C19H42ClN,True,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-],C19H42ClN,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,27,Sodium decanesulfonate,CCCCCCCCCCS(=O)(=O)[O-].[Na+],C10H21NaO3S,True,CCCCCCCCCCS(=O)(=O)[O-].[Na+],C10H21NaO3S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,28,Lauroyl isopropanolamide,CCCCCCCCCCCC(=O)NC(C)CO,C15H31NO2,True,CCCCCCCCCCCC(=O)NC(C)CO,C15H31NO2,True,,structure_mismatch,True
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,29,Sodium dodecanesulfonate,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],C12H25NaO3S,True,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],C12H25NaO3S,True,,match,False
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,30,Octadecyltrimethylammonium chloride,CCCCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-],C21H46ClN,True,CCCCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-],C21H46ClN,True,,match,False

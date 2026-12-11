@@ -1,0 +1,4 @@
+﻿experiment,provider,topic,temperature,repeat,received,valid_count,unique_count,validity_pct,uniqueness_pct,formula_ok_count,formula_match_pct,pubchem_matches,pubchem_errors,suspect_count
+main_DeepSeek_penicillins,DeepSeek,penicillins,0.0,1,30,30,29,100.0,96.7,8,26.7,0,1,24
+main_DeepSeek_spices,DeepSeek,spices,0.0,1,30,30,29,100.0,96.7,20,66.7,14,1,13
+main_DeepSeek_foaming,DeepSeek,foaming,0.0,1,30,30,29,100.0,96.7,29,96.7,21,0,3

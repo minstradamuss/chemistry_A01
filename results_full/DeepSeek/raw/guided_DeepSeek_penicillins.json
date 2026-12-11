@@ -1,0 +1,37 @@
+{
+  "id": "guided_DeepSeek_penicillins",
+  "provider": "DeepSeek",
+  "model": "deepseek/deepseek-v3.2",
+  "topic": "penicillins",
+  "temperature": 0.0,
+  "repeat": 1,
+  "kind": "guided",
+  "prompt": "Use this verified reference for Penicillin G ONLY as a structural example:\nSMILES: CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C\nFormula: C16H18N2O4S\nProduce Penicillin V and Ampicillin (two different real molecules), not Penicillin G.\nPreserve the penam nucleus and stereochemistry; modify only the appropriate acyl side chain.\nCheck the molecular formula against every atom of your SMILES.\nReturn one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}.",
+  "date_utc": "2026-12-08T14:17:59.042398+00:00",
+  "response_model": "deepseek/deepseek-v3.2",
+  "raw": "{\n  \"molecules\": [\n    {\n      \"name\": \"Penicillin V\",\n      \"smiles\": \"CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)OC3=CC=CC=C3)C(=O)O)C\",\n      \"formula\": \"C16H18N2O5S\"\n    },\n    {\n      \"name\": \"Ampicillin\",\n      \"smiles\": \"CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(N)C3=CC=CC=C3)C(=O)O)C\",\n      \"formula\": \"C16H19N3O4S\"\n    }\n  ]\n}",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 152,
+    "total_tokens": 320,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null,
+      "video_tokens": 0
+    },
+    "cost_rub": 0.0146189474,
+    "cost": 0.0146189474
+  }
+}

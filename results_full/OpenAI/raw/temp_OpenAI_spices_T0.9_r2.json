@@ -1,0 +1,35 @@
+{
+  "id": "temp_OpenAI_spices_T0.9_r2",
+  "provider": "OpenAI",
+  "model": "openai/gpt-4.1-mini",
+  "topic": "spices",
+  "temperature": 0.9,
+  "repeat": 2,
+  "kind": "temperature",
+  "prompt": "Create a dataset of exactly 30 real, distinct molecules for this topic:\nIndividual compounds responsible for the taste, pungency or aroma of culinary spices, from different plants and chemical classes.\nFor each molecule give its common English name, chemically correct isomeric SMILES, and molecular formula.\nPay special attention to ring closures, valence, stereochemistry and the correspondence between name and structure.\nUse compact SMILES, at most 200 characters per molecule. Do not write repeated polymer units or hypothetical derivatives.\nDo not count synonyms or salts of the same molecule as distinct examples. Do not invent compounds to fill the list.\nReturn only one valid JSON object: {\"molecules\":[{\"name\":\"...\",\"smiles\":\"...\",\"formula\":\"...\"}]}\n",
+  "date_utc": "2026-12-08T14:05:56.627629+00:00",
+  "response_model": "openai/gpt-4.1-mini",
+  "raw": "{\n  \"molecules\": [\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"C1=CC(=C(C=C1C=C)O)OC\",\n      \"formula\": \"C10H12O2\"\n    },\n    {\n      \"name\": \"Cinnamaldehyde\",\n      \"smiles\": \"C=CC=CC=O\",\n      \"formula\": \"C9H8O\"\n    },\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CC(=O)NC1=CC=CC=C1CCC=CC(C)CCC\",\n      \"formula\": \"C18H27NO3\"\n    },\n    {\n      \"name\": \"Piperine\",\n      \"smiles\": \"COC1=CC=CC=C1CC=CC2=NC=NC=C2\",\n      \"formula\": \"C17H19NO3\"\n    },\n    {\n      \"name\": \"Thymol\",\n      \"smiles\": \"CC1=CC(=CC=C1O)C\",\n      \"formula\": \"C10H14O\"\n    },\n    {\n      \"name\": \"Carvacrol\",\n      \"smiles\": \"CC1=CC(=CC=C1O)C\",\n      \"formula\": \"C10H14O\"\n    },\n    {\n      \"name\": \"Limonene\",\n      \"smiles\": \"CC1=CCC(CC1)C=C\",\n      \"formula\": \"C10H16\"\n    },\n    {\n      \"name\": \"Menthol\",\n      \"smiles\": \"CC(C)C1CCC(C)CC1O\",\n      \"formula\": \"C10H20O\"\n    },\n    {\n      \"name\": \"Anethole\",\n      \"smiles\": \"COC1=CC=CC=C1C=CC=C\",\n      \"formula\": \"C10H12O\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"C1=CC=C2C(=C1)OC=C2CC\",\n      \"formula\": \"C10H10O2\"\n    },\n    {\n      \"name\": \"Allyl isothiocyanate\",\n      \"smiles\": \"C=CCN=C=S\",\n      \"formula\": \"C4H5NS\"\n    },\n    {\n      \"name\": \"Myristicin\",\n      \"smiles\": \"COC1=CC=CC2=C1OC=C2CC=C\",\n      \"formula\": \"C11H12O3\"\n    },\n    {\n      \"name\": \"Geraniol\",\n      \"smiles\": \"CC(=CCC=C(C)C)CO\",\n      \"formula\": \"C10H18O\"\n    },\n    {\n      \"name\": \"Zingerone\",\n      \"smiles\": \"COC1=CC=C(C=C1)CC=O\",\n      \"formula\": \"C11H14O3\"\n    },\n    {\n      \"name\": \"Curcumin\",\n      \"smiles\": \"C=CC(=CC=O)CC(=O)CC=CC=O\",\n      \"formula\": \"C21H20O6\"\n    },\n    {\n      \"name\": \"Safranal\",\n      \"smiles\": \"CC1=CC=C(C=C1)C=O\",\n      \"formula\": \"C10H14O\"\n    },\n    {\n      \"name\": \"Eucalyptol\",\n      \"smiles\": \"C1CC2CCC1(C2)O\",\n      \"formula\": \"C10H18O\"\n    },\n    {\n      \"name\": \"Trans-anethole\",\n      \"smiles\": \"COC1=CC=CC=C1C=CC=C\",\n      \"formula\": \"C10H12O\"\n    },\n    {\n      \"name\": \"Caryophyllene\",\n      \"smiles\": \"CC1=CCC2C(C1)CCC3C2CCC(C3)C\",\n      \"formula\": \"C15H24\"\n    },\n    {\n      \"name\": \"Beta-caryophyllene oxide\",\n      \"smiles\": \"CC1=CCC2C(C1)CCC3C2CC1OC(C3)C1\",\n      \"formula\": \"C15H24O\"\n    },\n    {\n      \"name\": \"Carvone\",\n      \"smiles\": \"CC1=CC(=C(C=C1)C=O)C\",\n      \"formula\": \"C10H14O\"\n    },\n    {\n      \"name\": \"Thujone\",\n      \"smiles\": \"CC1CCC2C1(CCC2=O)C\",\n      \"formula\": \"C10H16O\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"C1=CC=C2C(=C1)OCC2=CC=C\",\n      \"formula\": \"C10H10O2\"\n    },\n    {\n      \"name\": \"Cinnamic acid\",\n      \"smiles\": \"C1=CC=CC=C1C=CC(=O)O\",\n      \"formula\": \"C9H8O2\"\n    },\n    {\n      \"name\": \"Isoeugenol\",\n      \"smiles\": \"C=C1C=CC(=CC1OC)O\",\n      \"formula\": \"C10H12O2\"\n    },\n    {\n      \"name\": \"Methyleugenol\",\n      \"smiles\": \"COC1=CC=CC=C1CC=C\",\n      \"formula\": \"C11H14O2\"\n    },\n    {\n      \"name\": \"Linalool\",\n      \"smiles\": \"CC(C)C=CC(C)O\",\n      \"formula\": \"C10H18O\"\n    },\n    {\n      \"name\": \"Bornyl acetate\",\n      \"smiles\": \"CC(=O)O[C@@]1(C)CC[C@H]2C[C@H]1C2\",\n      \"formula\": \"C12H20O2\"\n    },\n    {\n      \"name\": \"Pulegone\",\n      \"smiles\": \"CC1=CC(=O)CCC1\",\n      \"formula\": \"C10H16O\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"C1=CC=C2C(=C1)OCC2=CC=C\",\n      \"formula\": \"C10H10O2\"\n    }\n  ]\n}",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1384,
+    "prompt_tokens": 157,
+    "total_tokens": 1541,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    },
+    "cost_rub": 0.58792,
+    "cost": 0.58792
+  }
+}
